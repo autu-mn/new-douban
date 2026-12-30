@@ -1,6 +1,6 @@
 # 项目完成报告：基于 PostgreSQL 的新豆瓣
 
-仓库地址：待建
+仓库地址：https://github.com/autu-mn/new-douban
 
 ## 1. 项目目标
 
