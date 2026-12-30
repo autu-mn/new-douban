@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38232273",
+  "file": "book-38232273.jpg",
+  "sha256": "4e3e70f9c677508a7d199adae981d2b37381053bd073b701b02de28bcccf79fc",
+  "width": 262,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/757/757423515.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787574235151",
+  "matched_by": "9787574235151",
+  "label": "灰質（簡體書）",
+  "observed": "2026-12-29T21:37:37+08:00"
+}

@@ -1,0 +1,16 @@
+# Local database, credentials and raw crawl caches
+/private/postgres/
+/private/source/
+/private/extras/
+/private/review_sources/
+/private/review_refresh/
+/private/_ref_docs_*
+/交付/
+/output/
+/tmp/
+/大作业二：豆瓣系统开发.pdf
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

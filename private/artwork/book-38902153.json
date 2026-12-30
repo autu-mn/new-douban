@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38902153",
+  "file": "book-38902153.jpg",
+  "sha256": "4b98aad7e2ef173cb74a47f247fdf464c698901b08a33fd4f7a868ab837c3fde",
+  "width": 246,
+  "height": 348,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/10/19/bfb3a839-55ff-4c96-9043-b64fd69fae25.jpg",
+  "page": "https://neodb.social/book/0ozVtoBUeOwL9llEuRowIh",
+  "matched_by": "9787559697097",
+  "label": "造神之后",
+  "observed": "2026-12-30T01:35:11+08:00"
+}

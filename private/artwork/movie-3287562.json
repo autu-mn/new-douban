@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "3287562",
+  "file": "movie-3287562.jpg",
+  "sha256": "4867f66b3488df44b3b8c84441761fe85d44a82e36535d9b2149b5285520a7f4",
+  "width": 342,
+  "height": 514,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/b1BT309QWjtFUlJPLmXmrcHOWEL.jpg",
+  "page": "https://www.themoviedb.org/movie/20352",
+  "matched_by": "tt1323594",
+  "label": "Despicable Me",
+  "observed": "2026-12-29T21:41:25+08:00"
+}

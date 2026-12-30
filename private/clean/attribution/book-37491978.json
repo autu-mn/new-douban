@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "37491978",
+  "source": "https://book.douban.com/subject/37491978/comments/",
+  "observed": "2026-12-29T21:36:25+08:00",
+  "items": [
+    {
+      "key": "4862025635",
+      "body_sha256": "b666352ae5e8ee0da53bf2ed7ed8d862ba973b3962ae428b254d2b81155c88b1",
+      "nickname": "Iuloay",
+      "useful": 155,
+      "published": "2026-07-13T14:54:59+08:00"
+    },
+    {
+      "key": "4882423869",
+      "body_sha256": "6b4bc58174f7005a0f95fe6617b77cc18b80c1f535da45385ffb95e021dd2adc",
+      "nickname": "伊夏",
+      "useful": 105,
+      "published": "2026-07-13T10:27:42+08:00"
+    },
+    {
+      "key": "4883061315",
+      "body_sha256": "f7b8d53fc7db37bcd86341d119d0521c35ed08acca9b8c54d5632e1a5f8b1397",
+      "nickname": "571571571喵总",
+      "useful": 73,
+      "published": "2026-07-07T14:41:41+08:00"
+    },
+    {
+      "key": "4895810384",
+      "body_sha256": "c6a1065b38470a50d8e945a2bedf5490f8dc40e545420257cea71b106ddcd781",
+      "nickname": "Alain",
+      "useful": 60,
+      "published": "2026-07-22T13:52:05+08:00"
+    },
+    {
+      "key": "4885955371",
+      "body_sha256": "6f6b5b5cf5b1192b022f4daa9e0f8b147e1943f4efebb7114f8b0e478a9bd318",
+      "nickname": "danyboy",
+      "useful": 20,
+      "published": "2026-07-25T01:47:07+08:00"
+    },
+    {
+      "key": "4910375999",
+      "body_sha256": "2ae758a68a7743b717f8e0c45087282f1717eb282e36ceaeb98d0c2b6169db41",
+      "nickname": "润生",
+      "useful": 16,
+      "published": "2026-08-10T15:40:21+08:00"
+    },
+    {
+      "key": "4908151963",
+      "body_sha256": "67821451ada601a7066ec191bf1faa778ded836cde16927ea1e05c6a9c8b6a4c",
+      "nickname": "无名",
+      "useful": 14,
+      "published": "2026-08-03T17:05:22+08:00"
+    },
+    {
+      "key": "4948210434",
+      "body_sha256": "24e0ad6ed2f668686b0d916326611b1012a202a9a5faaec4c4050d93652d57f7",
+      "nickname": "蓝槿安",
+      "useful": 16,
+      "published": "2026-09-20T12:58:43+08:00"
+    },
+    {
+      "key": "4925927450",
+      "body_sha256": "9eeb73ae25a71478ad58e58d4c3051f7b3c327a5b4d50b17a0434d682afb27e1",
+      "nickname": "三角",
+      "useful": 12,
+      "published": "2026-08-22T02:57:27+08:00"
+    },
+    {
+      "key": "4903038992",
+      "body_sha256": "3b95993801bde2f8260c3eaaf7fbe7758f6a76634e0dfd9af5cfb272f9f00c64",
+      "nickname": "梦的着陆｀",
+      "useful": 13,
+      "published": "2026-07-29T20:53:24+08:00"
+    },
+    {
+      "key": "4888281960",
+      "body_sha256": "4afdb28049103b0a60754b6694958788b16673c0e8df08cebf3eefcd270119f1",
+      "nickname": "行了",
+      "useful": 8,
+      "published": "2026-07-22T20:44:03+08:00"
+    },
+    {
+      "key": "4893176366",
+      "body_sha256": "454c95a2544ffdb9c55a225c0ed8c1055833e7f8c43a228d24147ac5b1b448a4",
+      "nickname": "皓水",
+      "useful": 9,
+      "published": "2026-07-19T17:14:57+08:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "2567698",
+  "file": "book-2567698.jpg",
+  "sha256": "6d664e5d6959da2250b24d895197d8fb010db11f12a3728010147f63154091f7",
+  "width": 303,
+  "height": 438,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/bangumi/2024/12/22/184db1d2-e3a0-4e55-8111-464c00d8e8c8.jpg",
+  "page": "https://neodb.social/book/7OGqnJkxiQZImAxD9aAgMr",
+  "matched_by": "9787536692930",
+  "label": "三体",
+  "observed": "2026-12-30T01:34:14+08:00"
+}

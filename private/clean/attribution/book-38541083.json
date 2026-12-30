@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38541083",
+  "observed": "2026-12-30T02:08:04+08:00",
+  "source": "https://book.douban.com/subject/38541083/comments/",
+  "items": [
+    {
+      "key": "4973178423",
+      "body_sha256": "f7503eeb97800303fd5847cf745865518084e43a52d84fd1a76f776906235ce1",
+      "nickname": "黄晋虬",
+      "useful": 2,
+      "published": "2026-10-24T13:16:04+08:00"
+    },
+    {
+      "key": "4966292247",
+      "body_sha256": "0e2f7ccc5a3793a9c5f70aa31943ad62b92e822c81f1655905a799721faf932b",
+      "nickname": "章鱼哥",
+      "useful": 2,
+      "published": "2026-10-23T09:20:46+08:00"
+    },
+    {
+      "key": "4973339836",
+      "body_sha256": "dea9f9c2ff0f3a8f95977d872768fd70eb64f3638bec6b07d1fdceaa28f91898",
+      "nickname": "胖咂 (˘•ω•˘)ง",
+      "useful": 1,
+      "published": "2026-10-24T16:39:02+08:00"
+    },
+    {
+      "key": "4973622625",
+      "body_sha256": "bb95b80246fbbf6e402b189cc2483fee70ae9ac3c65325aa4487420e98a77ae0",
+      "nickname": "大熊乖乖",
+      "useful": 1,
+      "published": "2026-10-24T21:55:55+08:00"
+    },
+    {
+      "key": "4972616738",
+      "body_sha256": "ed95d60ee547fe0db805829e4c722eccf704b3348b5ac6208d782f2415c09cea",
+      "nickname": "菠萝",
+      "useful": 0,
+      "published": "2026-11-11T20:20:09+08:00"
+    },
+    {
+      "key": "4966906629",
+      "body_sha256": "65a8869693ca3771853c503ddf0abdedddf2b36e8e0ecbc895e8557cfdcc6560",
+      "nickname": "齐青凰",
+      "useful": 0,
+      "published": "2026-10-27T00:42:24+08:00"
+    },
+    {
+      "key": "4979546082",
+      "body_sha256": "83e584ec70f10e818505d2db21bf25ddd60e33b66210bbc6c850224aa8d62c2d",
+      "nickname": "东林皆石",
+      "useful": 0,
+      "published": "2026-11-13T21:02:45+08:00"
+    },
+    {
+      "key": "4999508568",
+      "body_sha256": "0553b3a188ab1c7ea4be7c90d8a837152469bcb120d74f08fea85cbbc00ffff4",
+      "nickname": "Myrtle",
+      "useful": 0,
+      "published": "2026-12-02T23:35:14+08:00"
+    },
+    {
+      "key": "4984424664",
+      "body_sha256": "c137148b9a30f41c1c0ce00d3af7e1aed6601e77b6271499d8d4cef9c6d20b5e",
+      "nickname": "SuperMomo🧚‍♀",
+      "useful": 0,
+      "published": "2026-11-08T11:46:09+08:00"
+    },
+    {
+      "key": "4987127371",
+      "body_sha256": "3e610933bfafa0ab8ebcfbb843687507a856eb1ad3fc58147709872bc37745e4",
+      "nickname": "湘湘波尔卡",
+      "useful": 0,
+      "published": "2026-11-11T23:57:24+08:00"
+    },
+    {
+      "key": "4989931596",
+      "body_sha256": "20055e406f70bf24c2a12bba6faa1007d8c26362713153d9c94be818bd109a2c",
+      "nickname": "狗尾巴草",
+      "useful": 0,
+      "published": "2026-11-15T20:46:07+08:00"
+    },
+    {
+      "key": "4983713354",
+      "body_sha256": "fc83ca2e2ae21793fb09110e81581aae13b4cbeb66c3117a08f4921eb7bc6844",
+      "nickname": "庄亦谐",
+      "useful": 0,
+      "published": "2026-11-07T15:25:16+08:00"
+    }
+  ]
+}

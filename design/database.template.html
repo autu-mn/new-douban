@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>新豆瓣 · 数据库关系图与字典</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102f42;background:#f4f8f7;font:15px/1.55 "Microsoft YaHei",sans-serif}
+main{width:min(1220px,96%);margin:22px auto}h1,h2,h3,p{margin:0}h1{font-size:26px}h2{font-size:21px}h3{font-size:16px;margin:18px 0 6px}
+.top,.line{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}p{color:#536777}input,button{background:white;color:#006653;border:1px solid #a6bcb7;border-radius:6px;padding:8px 12px;font:inherit;max-width:100%}button{cursor:pointer}button:hover,button:focus-visible{background:#e6f6ee}
+.box{border:1px solid #d0e3df;background:white;border-radius:14px;margin-top:16px;padding:16px 22px}
+.scroll{overflow:auto}svg{display:block;width:100%;min-width:995px}path{fill:none;stroke:#879eac;stroke-width:1.6}marker path{fill:#879eac;stroke:none}
+g{cursor:pointer}g rect{stroke:#a9c5c6;fill:#f3f8fa;stroke-width:1.3}g.ext rect{fill:#f4f2fc;stroke:#bcb5da}g.user rect{fill:#eaf6ee;stroke:#a1c5ad}g text{font:600 15px "Segoe UI",sans-serif;fill:#102f42;text-anchor:middle;pointer-events:none}g text.zh{font:13px "Microsoft YaHei";fill:#40596b}
+g:focus,button:focus-visible,input:focus-visible{outline:3px solid #1464ad}g:hover rect,g:focus rect,g.chosen rect{fill:#006653;stroke:#006653}g:hover text,g:focus text,g.chosen text{fill:white}.near rect{stroke:#006653;stroke-width:2.5}.active{stroke:#006653;stroke-width:3}.fade{opacity:.28}.hit rect{stroke:#c87314;stroke-width:3}small{font-size:13px;color:#536777}
+code{font-family:Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}th,td{padding:7px 12px;border-bottom:1px solid #e5edeb;text-align:left}th{background:#f0f6f5}table{border-collapse:collapse;width:100%;margin-top:12px;min-width:680px}
+#matches,#related{display:flex;gap:8px;flex-wrap:wrap}#matches:not(:empty),#related{margin-top:12px}li{margin:6px 0}summary{margin-top:14px;font-weight:bold;cursor:pointer;color:#006653}a{color:#006653}#card{scroll-margin-top:10px}.match{background:#fff4da}
+@media(max-width:650px){.box{padding:12px}h1{font-size:21px}.line{gap:6px}.scroll{scrollbar-width:thin}}
+@media print{.top .line,#matches,button{display:none}svg{min-width:0}body{background:white}.scroll{overflow:visible}.box{break-inside:avoid}.fade{opacity:1}}
+</style>
+<main><div class="top"><div><h1>新豆瓣　数据库关系图</h1><p id="count"></p></div><div class="line"><input type="search" placeholder="查表、字段或中文含义" aria-label="搜索表或字段" id="q"><button id="clear">显示全部</button></div></div>
+<div id="matches" aria-live="polite"></div>
+<section class="box"><div class="line"><b><span style="color:#64539a">● 电影与图书资料</span>　<span style="color:#365a7c">● 作品与分类</span>　<span style="color:#006653">● 账号与互动</span></b><small>箭头从外键指向父表。点表查看字段和基数。</small></div>
+<div class="scroll"><svg viewBox="0 0 1200 535" aria-label="20 张表及外键，表均可用键盘选择"><defs><marker id="tip" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4"><path d="M0,0L8,4L0,8Z"/></marker></defs></svg></div>
+<p id="hint">关注有两个方向，来源短评与站内短评共用一张主表。试着点选 review 或 follow。</p></section>
+<section class="box" id="card" aria-live="polite"></section>
+<section class="box"><h2>普通视图</h2><ul id="views"></ul></section>
+</main>
+<script type="application/json" id="schema">__CATALOG__</script>
+<script>
+const $=s=>document.querySelector(s),data=JSON.parse($('#schema').textContent),T=data.tables,E=data.edges;
+const pos={film_release:[110,55],film_fact:[110,160],book_fact:[110,265],detail_credit:[110,370],work_reference:[340,265],tag:[340,55],work_tag:[575,55],work:[575,265],work_credit:[340,475],cover_asset:[575,475],rating:[810,55],shelf_mark:[810,160],review:[810,265],review_source_detail:[810,370],collection_item:[810,475],auth_session:[1050,55],review_like:[1050,160],account:[1050,265],follow:[1050,370],collection:[1050,475]};
+const edgePaths={
+'film_release.film_fact':'M110 86V129','film_fact.work_reference':'M204 160H340V234','book_fact.work_reference':'M204 265H246','detail_credit.work_reference':'M204 370H340V296','work_reference.work':'M434 265H481',
+'work_tag.tag':'M481 55H434','work_tag.work':'M575 86V234','work_credit.work':'M434 475H456V392H505V296','cover_asset.work':'M575 444V296',
+'rating.work':'M716 55H675V202H610V234','rating.account':'M904 55H923V203H982V234','shelf_mark.work':'M716 160H694V225H655V234','shelf_mark.account':'M904 160H914V222H962V234',
+'review.work':'M716 265H669','review.account':'M904 265H956','review_source_detail.review':'M810 339V296',
+'collection_item.work':'M716 475H690V318H646V296','collection_item.collection':'M904 475H956',
+'auth_session.account':'M1144 55H1175V241H1144','review_like.review':'M990 191V212H810V234','review_like.account':'M1050 191V234',
+'follow.follower_id':'M1025 339V296','follow.followed_id':'M1075 339V296','collection.account':'M1144 475H1175V285H1144'};
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const names=Object.keys(T),card=$('#card');
+const relation=x=>x.child+' ('+x.keys.join(', ')+') → '+x.parent+' ('+x.other.join(', ')+')';
+$('#count').textContent='PostgreSQL '+data.version+'　'+names.length+' 表　'+names.reduce((n,t)=>n+T[t].cols.length,0)+' 字段　'+E.length+' 条外键　'+Object.keys(data.views).length+' 视图';
+$('svg').insertAdjacentHTML('beforeend',E.map((x,i)=>{
+ const p=edgePaths[x.child+'.'+(x.child==='follow'?x.keys[0]:x.parent)];if(!p)throw Error(relation(x));
+ return '<path id="e'+i+'" d="'+p+'" marker-end="url(#tip)"><title>'+relation(x)+'</title></path>'
+}).join('')+names.map(t=>{
+ const [x,y]=pos[t];return '<g tabindex="0" role="button" id="t-'+t+'" class="'+(x<250||t==='work_reference'?'ext':x>700?'user':'')+'" transform="translate('+x+' '+y+')"><rect x="-94" y="-31" width="188" height="62" rx="9"/><text y="-4">'+t+'</text><text class="zh" y="17">'+T[t].title+'</text></g>'
+}).join(''));
+const buttons=ts=>ts.map(t=>'<button data-table="'+t+'">'+t+'　'+T[t].title+'</button>').join('');
+const ul=xs=>'<ul>'+xs.map(x=>'<li><code>'+esc(x)+'</code></li>').join('')+'</ul>';
+function choose(t){
+ const m=T[t],around=new Set(),rels=[];
+ E.forEach((x,i)=>{
+  const hit=x.parent===t||x.child===t;$('#e'+i).classList.toggle('active',hit);$('#e'+i).classList.toggle('fade',!!t&&!hit);
+  if(hit){around.add(x.child===t?x.parent:x.child);rels.push(relation(x)+'　每条子记录对应 '+(x.optional?'0 或 1':'1')+' 个父记录，父记录对应 '+(x.one?'0 或 1':'0 至多')+' 个子记录')}
+ });
+ names.forEach(k=>{let g=$('#t-'+k);g.classList.toggle('chosen',k===t);g.classList.toggle('near',around.has(k));g.classList.toggle('fade',!!t&&k!==t&&!around.has(k))});
+ if(!m){card.innerHTML='<h2>字段与约束</h2><p>选择关系图中的任意表，或在上方搜索字段。</p>';return}
+ const q=$('#q').value.trim().toLowerCase();
+ card.innerHTML='<div class="line"><h2>'+t+'　'+m.title+'</h2><b>主键　'+m.pk.join(' + ')+'</b></div><div id="related">'+buttons([...around])+'</div>'+ul(rels)+
+ '<div class="scroll"><table><thead><tr><th>字段</th><th>数据库类型</th><th>可空性</th><th>默认值或生成方式</th><th>含义</th></tr></thead><tbody>'+
+ m.cols.map(row=>'<tr class="'+(q&&row.join(' ').toLowerCase().includes(q)?'match':'')+'">'+row.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+
+ '<details><summary>全部约束、唯一键及删除规则</summary>'+ul(m.rules.map(([n,v])=>n+'　'+v))+'</details>'+
+ (m.idx.length?'<details><summary>显式索引及用途</summary>'+ul(m.idx.map(v=>v.join('　')))+'</details>':'')+
+ (m.triggers.length?'<details><summary>触发器</summary>'+ul(m.triggers)+'</details>':'');
+}
+names.forEach(t=>{const g=$('#t-'+t);g.onclick=()=>choose(t);g.onkeydown=ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();choose(t)}}});
+document.addEventListener('click',ev=>{if(ev.target.dataset.table){choose(ev.target.dataset.table);card.scrollIntoView()}});
+$('#q').oninput=()=>{const q=$('#q').value.trim().toLowerCase();choose(null);const hits=names.filter(t=>q&&[t,T[t].title,...T[t].cols.flat()].join(' ').toLowerCase().includes(q));names.forEach(t=>$('#t-'+t).classList.toggle('hit',hits.includes(t)));$('#matches').innerHTML=buttons(hits)||(q?'没有找到相关字段':'');if(hits.length===1)choose(hits[0])};
+$('#clear').onclick=()=>{$('#q').value='';$('#q').oninput()};
+$('#views').innerHTML=Object.entries(data.views).map(([k,v])=>'<li><b>'+k+'</b>　'+v+'</li>').join('');
+choose(null);
+</script></html>

@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "37455862",
+  "source": "https://book.douban.com/subject/37455862/comments/",
+  "observed": "2026-12-29T21:36:43+08:00",
+  "items": [
+    {
+      "key": "4966313959",
+      "body_sha256": "5e605766361ea46128c324d3b46103ca8091f016f30be26fd5be22e9fa7f753b",
+      "nickname": "文学车间",
+      "useful": 23,
+      "published": "2026-10-15T12:54:19+08:00"
+    },
+    {
+      "key": "4971641809",
+      "body_sha256": "b6b8514e9220e95c962c5af8005c25e83d04503f797221cc88a121117acab4db",
+      "nickname": "是鱼",
+      "useful": 11,
+      "published": "2026-10-22T13:31:54+08:00"
+    },
+    {
+      "key": "4890325660",
+      "body_sha256": "72d8ed6d7114b2c9edb81e38cf57f0215afb74a3cb19dc66871364be6aba7b00",
+      "nickname": "土星记事",
+      "useful": 7,
+      "published": "2026-10-29T21:13:55+08:00"
+    },
+    {
+      "key": "4601017854",
+      "body_sha256": "9f12e71cb0bd189d742bdc95a939dc7fd9a659cf145a418d222e1b42977e5033",
+      "nickname": "林雨希",
+      "useful": 7,
+      "published": "2026-10-30T02:38:33+08:00"
+    },
+    {
+      "key": "4964554791",
+      "body_sha256": "352f4d896324e947c415b142f59ad609a171ef279c87043da44e17b37b29677a",
+      "nickname": "齐物",
+      "useful": 6,
+      "published": "2026-10-28T22:53:57+08:00"
+    },
+    {
+      "key": "4989541512",
+      "body_sha256": "c6ae7e6ff739861c181e963206f6d336fc7bd7bedeb418546406aaec9123bcca",
+      "nickname": "洛",
+      "useful": 4,
+      "published": "2026-11-15T11:59:56+08:00"
+    },
+    {
+      "key": "4975151355",
+      "body_sha256": "7f8614d28963937b148aaafb9c88d53db4b4c1a17d6d73d6848520e9866fa39a",
+      "nickname": "长安",
+      "useful": 3,
+      "published": "2026-10-30T23:18:39+08:00"
+    },
+    {
+      "key": "4966459932",
+      "body_sha256": "b5ecb8ebdbb5c0cc9b3bc577ef8d65b0ea8738f8b31e7278217bb921cade35cd",
+      "nickname": "热带雪人",
+      "useful": 3,
+      "published": "2026-10-27T01:06:21+08:00"
+    },
+    {
+      "key": "4971731576",
+      "body_sha256": "38196e19bcb76c316b26fe543d0059b9676e71a6094c13147f989d29eec62387",
+      "nickname": "深夜球迷",
+      "useful": 4,
+      "published": "2026-10-22T15:59:09+08:00"
+    },
+    {
+      "key": "4974360038",
+      "body_sha256": "ac0226dc10cbfaf205a8a7d209a06219fca7dadcf69799870b7468808201b490",
+      "nickname": "CKG48-金秋天",
+      "useful": 3,
+      "published": "2026-10-25T18:46:00+08:00"
+    },
+    {
+      "key": "4970283810",
+      "body_sha256": "8d18da132ec163490bf254c8a177a2447b9d53e5c93f15ff72f93921b536eee0",
+      "nickname": "时间之葬",
+      "useful": 2,
+      "published": "2026-11-07T14:56:41+08:00"
+    },
+    {
+      "key": "4978527007",
+      "body_sha256": "1bffacb1169a83b5e2cfd1f4459416bfa8c83d31371f0680cb61104da7fc6586",
+      "nickname": "Esse",
+      "useful": 2,
+      "published": "2026-11-22T23:06:53+08:00"
+    }
+  ]
+}

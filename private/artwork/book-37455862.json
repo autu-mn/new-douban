@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37455862",
+  "file": "book-37455862.jpg",
+  "sha256": "9b4361e805acfefd14142108d9e2d4e5bb46ee8fc901ef6ab0a4a815e1cc861b",
+  "width": 270,
+  "height": 384,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/10/15/e1ef3ce6-d8e6-4335-9faf-9a5dd997d622.jpg",
+  "page": "https://neodb.social/book/6mmt37a6OFT5EE6OGPjwWZ",
+  "matched_by": "9787222240469",
+  "label": "涉过意识之流",
+  "observed": "2026-12-30T01:35:39+08:00"
+}

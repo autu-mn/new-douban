@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38676228",
+  "file": "book-38676228.webp",
+  "sha256": "b8efea3bc6b89e5d55997660b6baec742bf76b91611c567592d89f4898444f36",
+  "width": 270,
+  "height": 385,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/11/18/27a4cb61-c84d-4307-bbf6-fa1fbb9c94b7.webp",
+  "page": "https://neodb.social/book/3kCoKezC7JZpHOOBdCiMc9",
+  "matched_by": "9787545220803",
+  "label": "北风吹响羊骨头",
+  "observed": "2026-12-30T01:34:19+08:00"
+}

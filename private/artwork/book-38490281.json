@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38490281",
+  "file": "book-38490281.jpg",
+  "sha256": "da6c3e939653b2c41cb4f32f414d0f9ece02a5c7987498506229033d55e2a815",
+  "width": 475,
+  "height": 720,
+  "provider": "当当读书",
+  "source": "https://platform-permanent.ddimg.cn/pt-media-info-soa-resource/digital/product/58/2/1901405802_cc_cover.jpg?version=aef5edba-ba7f-449a-a47c-40ae87fb9e33",
+  "page": "https://e.dangdang.com/touch/products/1901405802.html",
+  "matched_by": "9787513364560",
+  "label": "诡计总导演",
+  "observed": "2026-12-30T01:38:07+08:00"
+}

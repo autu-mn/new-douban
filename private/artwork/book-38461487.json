@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38461487",
+  "file": "book-38461487.jpg",
+  "sha256": "88dd7052b16e45971ebf0ff725a6f0a0dfa9e300717eae829e8698263ed28f31",
+  "width": 440,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/751/751336406.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787513364065",
+  "matched_by": "9787513364065",
+  "label": "落在我身上的雨（簡體書）",
+  "observed": "2026-12-29T21:37:49+08:00"
+}

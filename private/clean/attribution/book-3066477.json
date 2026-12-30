@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "3066477",
+  "observed": "2026-12-30T02:07:17+08:00",
+  "source": "https://book.douban.com/subject/3066477/comments/",
+  "items": [
+    {
+      "key": "463940703",
+      "body_sha256": "1d4422e3b24702d938f5e0d0d9ae6e5c42fa7ded9016cbee6b2bfc5ab80519ab",
+      "nickname": "玑衡",
+      "useful": 7543,
+      "published": "2011-11-30T23:52:05+08:00"
+    },
+    {
+      "key": "615347652",
+      "body_sha256": "194f9c9e334d3f724da9b3f07824901a87257992b6ca13dc378a033a468a0763",
+      "nickname": "卜卜",
+      "useful": 5136,
+      "published": "2012-12-13T13:12:49+08:00"
+    },
+    {
+      "key": "781162846",
+      "body_sha256": "18145d54060c24d836cf03ec5dddcb91f0eb48cc323c677d806fb009969980a7",
+      "nickname": "黄青蕉",
+      "useful": 4554,
+      "published": "2014-02-27T12:37:19+08:00"
+    },
+    {
+      "key": "765313474",
+      "body_sha256": "2c0560eecf3d43e32765fdb72df6ed46db277c5fbad844308be02f9d885a3bbf",
+      "nickname": "恶魔奶爸Sam",
+      "useful": 3290,
+      "published": "2014-01-11T09:05:04+08:00"
+    },
+    {
+      "key": "490863407",
+      "body_sha256": "22056603677e558ea9987ef738735e1f410cfb67e0f62b78f6ede276840c38ea",
+      "nickname": "亚比煞",
+      "useful": 2267,
+      "published": "2012-02-03T13:20:42+08:00"
+    },
+    {
+      "key": "851830257",
+      "body_sha256": "58381803554869db9df6677b0cf202e2e1eb75ad1ff90a1aece6dc66e3d95e84",
+      "nickname": "Roland",
+      "useful": 1620,
+      "published": "2014-10-07T12:22:41+08:00"
+    },
+    {
+      "key": "657557973",
+      "body_sha256": "830b4534569d278629add409e4ec6e570ddb0d7caeb8df8805a224c975ad8694",
+      "nickname": "小波福娃",
+      "useful": 1122,
+      "published": "2013-03-22T19:36:34+08:00"
+    },
+    {
+      "key": "944494112",
+      "body_sha256": "84029452934288618253c7efea889c86134241d7ede5a88ff337c73a935c9377",
+      "nickname": "陈裸",
+      "useful": 1080,
+      "published": "2015-07-26T18:56:11+08:00"
+    },
+    {
+      "key": "339139013",
+      "body_sha256": "a1887026e779440457cc75b8aa958bc2f060c3018174c85e74c44c470725f874",
+      "nickname": "艾小柯",
+      "useful": 1096,
+      "published": "2011-01-12T07:57:19+08:00"
+    },
+    {
+      "key": "650782996",
+      "body_sha256": "d2493e4a1653f2adcf289d67d5e72fe58daf30fa58e5d396ddc2f3385d1a9893",
+      "nickname": "妈妈，我会在夏天开放吗？",
+      "useful": 728,
+      "published": "2013-03-04T18:50:13+08:00"
+    },
+    {
+      "key": "580630475",
+      "body_sha256": "d7b4549eefbfa113b161737547b115c448234e4fc31bfdf424a776fb94e9cfce",
+      "nickname": "查无此人",
+      "useful": 715,
+      "published": "2012-09-15T23:24:41+08:00"
+    },
+    {
+      "key": "418564374",
+      "body_sha256": "0eb443260e437007e0c402eadf3ea9514760c41a9815b11d511447d8bb22a2f1",
+      "nickname": "萨库拉",
+      "useful": 533,
+      "published": "2011-07-27T00:32:45+08:00"
+    }
+  ]
+}

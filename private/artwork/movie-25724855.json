@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "25724855",
+  "file": "movie-25724855.jpg",
+  "sha256": "f120afc8021b2ca94f899b950c2d06fc1e7e5c210bdbe18498dfb921f7a6d528",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/dIxoYFcj6EqD5KScuU8lWCftnvH.jpg",
+  "page": "https://www.themoviedb.org/movie/264644",
+  "matched_by": "tt3170832",
+  "label": "Room",
+  "observed": "2026-12-29T21:40:40+08:00"
+}

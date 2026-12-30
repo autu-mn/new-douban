@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38627395",
+  "observed": "2026-12-30T02:08:34+08:00",
+  "source": "https://book.douban.com/subject/38627395/comments/",
+  "items": [
+    {
+      "key": "4987080766",
+      "body_sha256": "af65b20433f64342b607d7008cdee749c8860107db6d7658faef3edaab9f3e85",
+      "nickname": "謎のヒロインX",
+      "useful": 19,
+      "published": "2026-11-11T23:05:55+08:00"
+    },
+    {
+      "key": "4986151225",
+      "body_sha256": "7070678a6e00fc57880077c08177859e7ae14d02add4546d1cb3477ddaf6100b",
+      "nickname": "最上大劈程衝斗",
+      "useful": 6,
+      "published": "2026-11-10T17:23:42+08:00"
+    },
+    {
+      "key": "5002516088",
+      "body_sha256": "dfe95b21546a535be2c9a6766969120e24cd7c08b303e0859de7f08eee33010b",
+      "nickname": "新星出版社",
+      "useful": 3,
+      "published": "2026-12-01T09:19:44+08:00"
+    },
+    {
+      "key": "4986169486",
+      "body_sha256": "f9c89c4848b5b7c5f8821833b45837933408c360191ca050fbabdff265372063",
+      "nickname": "一只Tomason",
+      "useful": 3,
+      "published": "2026-11-11T14:33:41+08:00"
+    },
+    {
+      "key": "4986771215",
+      "body_sha256": "a0c7693f5a97e53e1d0bdfa43d76312b15ab861af455172c38f9eed6fa9e83b5",
+      "nickname": "夏言",
+      "useful": 3,
+      "published": "2026-11-11T15:26:10+08:00"
+    },
+    {
+      "key": "4986177137",
+      "body_sha256": "12cb6f4cf739e1e2b2bbb4f9906a409320e187bf3f54263e2ad3a5ba2188275f",
+      "nickname": "彧文",
+      "useful": 3,
+      "published": "2026-12-03T00:06:30+08:00"
+    },
+    {
+      "key": "4980840054",
+      "body_sha256": "e6b83609ea650365c262f075cfb8ee971260a8198936469170bfe03351c112de",
+      "nickname": "不懈不戒",
+      "useful": 5,
+      "published": "2026-11-30T15:38:36+08:00"
+    },
+    {
+      "key": "4981113919",
+      "body_sha256": "d9d71e5bc94d37dfc76120be7619bbec2d8799020158af78ef68ecaf596f0325",
+      "nickname": "于百九",
+      "useful": 2,
+      "published": "2026-11-12T16:50:24+08:00"
+    },
+    {
+      "key": "4986801947",
+      "body_sha256": "34033702d8efc8798fa682402daace5a3db0105b6ca2a1c15145b2ce35c19c6f",
+      "nickname": "su27根本就没有",
+      "useful": 2,
+      "published": "2026-11-11T16:20:51+08:00"
+    },
+    {
+      "key": "4980007722",
+      "body_sha256": "84eccb481d93f2e85dcb30bec56e20a2ed5a110e4723a460374257d2acae2ca8",
+      "nickname": "罗夏sf",
+      "useful": 2,
+      "published": "2026-12-02T17:58:01+08:00"
+    },
+    {
+      "key": "4987329508",
+      "body_sha256": "135b0ac616688944f5877c9fe14d5e869ed5a8d6b79f295f40218f125b261f72",
+      "nickname": "bunny00",
+      "useful": 2,
+      "published": "2026-12-03T11:30:37+08:00"
+    },
+    {
+      "key": "4980825942",
+      "body_sha256": "573b0c9e68e81aa65c734f05bbe9b985ae06a97eb790b965a721b414442bae66",
+      "nickname": "特夫威斯",
+      "useful": 2,
+      "published": "2026-12-07T16:10:12+08:00"
+    }
+  ]
+}

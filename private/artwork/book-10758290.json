@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "10758290",
+  "file": "book-10758290.jpg",
+  "sha256": "c68c8934b5b329fcf247ffc8a9040e0f48c8d08078189aeca228c5525cc0a033",
+  "width": 287,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/730/730120435.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787301204351",
+  "matched_by": "9787301204351",
+  "label": "東晉門閥政治（簡體書）",
+  "observed": "2026-12-30T02:07:01+08:00"
+}

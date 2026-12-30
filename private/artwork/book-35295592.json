@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "35295592",
+  "file": "book-35295592.jpg",
+  "sha256": "ad70fb92adf969ed48d92973129acf1ffe20a317bcc5e9df57507c634045d75f",
+  "width": 270,
+  "height": 391,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/book/2021/09/161c0b17f9-f715-4bf0-832a-0985084284c3.jpg",
+  "page": "https://neodb.social/book/0QV7I0J8UT2Lly3JRA4aE8",
+  "matched_by": "9787521726473",
+  "label": "小狗钱钱",
+  "observed": "2026-12-30T01:34:05+08:00"
+}

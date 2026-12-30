@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38479655",
+  "source": "https://book.douban.com/subject/38479655/comments/",
+  "observed": "2026-12-29T21:37:28+08:00",
+  "items": [
+    {
+      "key": "4888890713",
+      "body_sha256": "ff5aa13ba9ae6ea1d37e4ded039cc982da7f4536d5fc53950e5ab237a26e8db6",
+      "nickname": "媛的春秋",
+      "useful": 46,
+      "published": "2026-07-14T10:53:17+08:00"
+    },
+    {
+      "key": "4929328468",
+      "body_sha256": "aa39ae168dcb7f876d6c49f1bf9228d7cee041117aa85545a0eba0f5b9678375",
+      "nickname": "空山驿马",
+      "useful": 9,
+      "published": "2026-08-25T19:42:51+08:00"
+    },
+    {
+      "key": "4946920858",
+      "body_sha256": "ec8edf253b5532bb1fcc8f1bab5f03ec05188bf0e030a434039590e8c7cb8677",
+      "nickname": "糯米团子头",
+      "useful": 8,
+      "published": "2026-09-18T17:46:27+08:00"
+    },
+    {
+      "key": "4931819434",
+      "body_sha256": "47cbde9a1a72f2905bd0068cd4d4051823f1ad43b4152aed022c0adc2e49a563",
+      "nickname": "不爱写信",
+      "useful": 8,
+      "published": "2026-08-28T20:51:17+08:00"
+    },
+    {
+      "key": "4952211034",
+      "body_sha256": "c0f17a1d935b92f57500fb93db67b2f990cf1d5a77860f77e82e84d45b916aa5",
+      "nickname": "momo",
+      "useful": 6,
+      "published": "2026-09-26T17:33:55+08:00"
+    },
+    {
+      "key": "4934450001",
+      "body_sha256": "c8225a048582daed53c2b760dbc8ac43939363537636d072969261092a1db11c",
+      "nickname": "北落师门",
+      "useful": 8,
+      "published": "2026-08-31T21:36:18+08:00"
+    },
+    {
+      "key": "4942292141",
+      "body_sha256": "47fc86173e4bcaede4c404156514d3842a9cb5e1232ef92cd049d058e45c946f",
+      "nickname": "别跟我说话",
+      "useful": 5,
+      "published": "2026-09-11T22:42:37+08:00"
+    },
+    {
+      "key": "4934183019",
+      "body_sha256": "54213ba58cdcfd9c428b6aa3e62fd7d9f0a3fda77fe6c4ddb6d818ca02170982",
+      "nickname": "OutsiderCa",
+      "useful": 7,
+      "published": "2026-08-31T14:59:52+08:00"
+    },
+    {
+      "key": "4927559757",
+      "body_sha256": "acd8f29ea3590a6f91614aaa52e00a107c68e7505717b2e24b09eb9e38b94add",
+      "nickname": "东东Ö",
+      "useful": 6,
+      "published": "2026-08-25T19:30:17+08:00"
+    },
+    {
+      "key": "4936311759",
+      "body_sha256": "f601bc2ad03d0d4e36eec47fe9aff86f8d39b8d99e69f952d88cafdf782db8ea",
+      "nickname": "Iuloay",
+      "useful": 5,
+      "published": "2026-09-03T12:50:07+08:00"
+    },
+    {
+      "key": "4933401365",
+      "body_sha256": "00c2639955294c4020995fa84f112d7bb1e0e1d285be2f10461d2270504613c7",
+      "nickname": "宫保鸡丁",
+      "useful": 4,
+      "published": "2026-08-30T16:43:21+08:00"
+    },
+    {
+      "key": "4940952413",
+      "body_sha256": "2872cf21d2e3d4627637e95f02ee2cbfe67e9245a8c796dfbd08a579bdddccd5",
+      "nickname": "吹",
+      "useful": 5,
+      "published": "2026-09-09T21:03:12+08:00"
+    }
+  ]
+}

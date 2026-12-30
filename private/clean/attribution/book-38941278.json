@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38941278",
+  "observed": "2026-12-30T02:08:42+08:00",
+  "source": "https://book.douban.com/subject/38941278/comments/",
+  "items": [
+    {
+      "key": "5002961558",
+      "body_sha256": "5f93118008635807c94262609018695215a91aa2cce9392ff3f740848c4b42a4",
+      "nickname": "狗窝搁不住剩馍",
+      "useful": 58,
+      "published": "2026-12-01T21:33:13+08:00"
+    },
+    {
+      "key": "5002794307",
+      "body_sha256": "e63f112b5fd268eff5e3af2a20ddc2d92fa33a607244351b4c67a29997b61d6d",
+      "nickname": "法妹儿",
+      "useful": 32,
+      "published": "2026-12-15T10:04:38+08:00"
+    },
+    {
+      "key": "5005048392",
+      "body_sha256": "0533d2e6466af5638d0e63dd92e71f85aaf699b557045e77fe8f774a1ceeb054",
+      "nickname": "闻夕felicity",
+      "useful": 24,
+      "published": "2026-12-11T13:43:49+08:00"
+    },
+    {
+      "key": "5002806936",
+      "body_sha256": "2eb5f4bde16c0918453a268aa7fa5c5514c99165059ce177e58d8ad17a75827f",
+      "nickname": "小某",
+      "useful": 34,
+      "published": "2026-12-16T14:59:18+08:00"
+    },
+    {
+      "key": "5003772012",
+      "body_sha256": "6dba917b4350e481a92b7fc966e0ff05ff17b0bde344edc17557fb6873e1f09c",
+      "nickname": "不吃甜品",
+      "useful": 18,
+      "published": "2026-12-04T11:56:09+08:00"
+    },
+    {
+      "key": "5004162556",
+      "body_sha256": "6a7ecb15bcd06f5ec7826e356f1b71a60a80406d55ff5951c515282e5a316f99",
+      "nickname": "北欧海盗",
+      "useful": 8,
+      "published": "2026-12-16T19:00:56+08:00"
+    },
+    {
+      "key": "5002816016",
+      "body_sha256": "2199653b70dd9bff7ec4749c6f0f08bcf09df97bd8276b3f48bf74a715744c54",
+      "nickname": "伊夏",
+      "useful": 7,
+      "published": "2026-12-18T11:02:52+08:00"
+    },
+    {
+      "key": "5003655868",
+      "body_sha256": "3519f6c946e9a4457bdcf4f3fe4c0a4298c907219aec4dd55155bf092387f215",
+      "nickname": "冬至",
+      "useful": 3,
+      "published": "2026-12-19T19:34:56+08:00"
+    },
+    {
+      "key": "5019733857",
+      "body_sha256": "88adc52807569696fd156dc9b4826c862bc5cf07105b72e3d84bf706dcb9f425",
+      "nickname": "Iroquois",
+      "useful": 4,
+      "published": "2026-12-21T19:58:02+08:00"
+    },
+    {
+      "key": "5011407059",
+      "body_sha256": "f2a64d159f6942b7f27235d16e00d243f8a25204e93a713b890dcf76f2bf29b8",
+      "nickname": "桂花西瓜辣辣米",
+      "useful": 4,
+      "published": "2026-12-11T16:32:03+08:00"
+    },
+    {
+      "key": "5004533244",
+      "body_sha256": "ffa7715c386895c935c001830cefc2a55641778c16c7b8b893ac6884cc69fedf",
+      "nickname": "白",
+      "useful": 3,
+      "published": "2026-12-21T22:09:01+08:00"
+    },
+    {
+      "key": "5002888765",
+      "body_sha256": "cf84fb9f59e929d53affab2a7a5b1d7f2e68405ae23754bc68be22b06d155b2a",
+      "nickname": "Jonathan",
+      "useful": 1,
+      "published": "2026-12-13T10:33:58+08:00"
+    }
+  ]
+}

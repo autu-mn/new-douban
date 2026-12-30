@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38622753",
+  "observed": "2026-12-30T02:08:28+08:00",
+  "source": "https://book.douban.com/subject/38622753/comments/",
+  "items": [
+    {
+      "key": "4961125292",
+      "body_sha256": "ed069c4d48b7656e75f5dfa39eb7bcb1822ebf411ce2e9dfc70e53246f34e334",
+      "nickname": "旗",
+      "useful": 138,
+      "published": "2026-10-18T15:28:39+08:00"
+    },
+    {
+      "key": "4954545987",
+      "body_sha256": "22bbc44be03cbf648f7e652e0513d10c7fb0a4a2d89ea5fa17f43974c610ddf4",
+      "nickname": "Apple.",
+      "useful": 16,
+      "published": "2026-10-05T18:03:00+08:00"
+    },
+    {
+      "key": "4947456335",
+      "body_sha256": "4be37b5b13f1926822c7e036a703c30ecb2dd38fd96dcf69e5d4d9db92024a28",
+      "nickname": "HowTalentedIAm",
+      "useful": 6,
+      "published": "2026-10-10T11:36:37+08:00"
+    },
+    {
+      "key": "4941999598",
+      "body_sha256": "38d6c642a23b1c035b7aaf24a34d984f50946d19ae5039730f12b53024c0c3b3",
+      "nickname": "乔乙",
+      "useful": 5,
+      "published": "2026-10-03T19:36:20+08:00"
+    },
+    {
+      "key": "4930821281",
+      "body_sha256": "5f35f1672ac55b24ba62427b20db58c288dcfb6eb9e46c0b0fa9700337c64bed",
+      "nickname": "金鱼池畔",
+      "useful": 4,
+      "published": "2026-10-01T17:51:43+08:00"
+    },
+    {
+      "key": "4953743606",
+      "body_sha256": "703ca87999404dbe8e0d91b633b5ebc968671d5c9272e21d40719641b989c4b7",
+      "nickname": "别吃蛋黄派",
+      "useful": 3,
+      "published": "2026-10-26T00:15:01+08:00"
+    },
+    {
+      "key": "4968496542",
+      "body_sha256": "5e826c4ac287d1465132a55e56dff6cbf5540699b83f721124c3e606de933a31",
+      "nickname": "幸福女司机",
+      "useful": 3,
+      "published": "2026-10-18T09:13:32+08:00"
+    },
+    {
+      "key": "4952863756",
+      "body_sha256": "7b3384c1a6d66b2721c16cb38f05f712534a16a1b6e987e6d4a2aba04a04d6af",
+      "nickname": "淼淼淼啊",
+      "useful": 6,
+      "published": "2026-09-27T14:46:02+08:00"
+    },
+    {
+      "key": "4930791919",
+      "body_sha256": "df57e54fa4529576841d41d5a61611a2bac995821dd89de29c48b0b13c9397d3",
+      "nickname": "土星记事",
+      "useful": 4,
+      "published": "2026-09-30T11:29:11+08:00"
+    },
+    {
+      "key": "4959482424",
+      "body_sha256": "f2a60881a5d95313dedd0cfda42f261dd8addb775242fe34f93c70cd1d431984",
+      "nickname": "玩一玩咯",
+      "useful": 3,
+      "published": "2026-10-07T01:54:43+08:00"
+    },
+    {
+      "key": "4931492745",
+      "body_sha256": "ff0074964c72118262f9eb2c808af7cf2b70b6892600e2e2b1216070fedc54cc",
+      "nickname": "整齐的条索",
+      "useful": 2,
+      "published": "2026-11-27T01:50:41+08:00"
+    },
+    {
+      "key": "4930774752",
+      "body_sha256": "e121d477c79fba2ca7f50f60ca9a3b197ae27ef8b1ed54c5b83f0b6555dc0b8b",
+      "nickname": "四火火火火",
+      "useful": 2,
+      "published": "2026-10-16T15:14:43+08:00"
+    }
+  ]
+}

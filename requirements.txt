@@ -1,0 +1,9 @@
+-r pilot/requirements.txt
+fastapi==0.169.1
+pydantic==2.13.5
+uvicorn==0.54.0
+argon2-cffi==25.1.0
+psycopg2-binary==2.9.13
+httpx==0.28.1
+pillow==12.3.0
+pytest==9.2.0

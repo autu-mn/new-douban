@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38613720",
+  "observed": "2026-12-30T02:08:22+08:00",
+  "source": "https://book.douban.com/subject/38613720/comments/",
+  "items": [
+    {
+      "key": "4970758895",
+      "body_sha256": "360b7e02d165b9d57f7c1aa580a67dfe5e35689d194e277edabe31d3133df2fc",
+      "nickname": "无状态",
+      "useful": 154,
+      "published": "2026-10-21T08:14:57+08:00"
+    },
+    {
+      "key": "4944297176",
+      "body_sha256": "9ddca431940168546217173bef7a0dfc8fadfd59659cca0a9aa1a51b978a3cfa",
+      "nickname": "此情",
+      "useful": 52,
+      "published": "2026-10-13T14:23:04+08:00"
+    },
+    {
+      "key": "4956469938",
+      "body_sha256": "a7293487464cf569f4e0f53659d6981cca4253ca43214936166ba2aee1730ee8",
+      "nickname": "柴",
+      "useful": 40,
+      "published": "2026-10-02T16:58:39+08:00"
+    },
+    {
+      "key": "4955626681",
+      "body_sha256": "7b45a27f0593131ee101a3e0f61512fff12b174bf9aeb3ded0453a3fb816f5bb",
+      "nickname": "阿梦",
+      "useful": 24,
+      "published": "2026-10-01T14:36:16+08:00"
+    },
+    {
+      "key": "4991311897",
+      "body_sha256": "5ef91e21e674d04813c0421151b221c14e2d6cef7249909a793321567372f76a",
+      "nickname": "袁长庚",
+      "useful": 21,
+      "published": "2026-11-17T15:55:51+08:00"
+    },
+    {
+      "key": "4969581526",
+      "body_sha256": "0ba67cad40448440fbcd7e4e678d360fc7dcc3bfa317e9213b1bcf4e5b8ee0d2",
+      "nickname": "malingcat",
+      "useful": 19,
+      "published": "2026-10-29T00:03:44+08:00"
+    },
+    {
+      "key": "4949287232",
+      "body_sha256": "d6d6fc65d844e0e22ef944e6c53e160cd7b189d31d207328c095bd37fc2788b0",
+      "nickname": "Gavin嘎嘎",
+      "useful": 23,
+      "published": "2026-09-22T00:43:17+08:00"
+    },
+    {
+      "key": "4954169695",
+      "body_sha256": "421a7a3d60fb6a943793721da3fc3bc5c5048240ebf1ee0906238de79f4beaab",
+      "nickname": "张小满",
+      "useful": 17,
+      "published": "2026-10-18T14:45:23+08:00"
+    },
+    {
+      "key": "4944313859",
+      "body_sha256": "b6903d352c2125d530d768a218797e551d3414f4796aaa00fb742a749b7eb9d0",
+      "nickname": "宋明蔚",
+      "useful": 13,
+      "published": "2026-10-31T14:22:20+08:00"
+    },
+    {
+      "key": "4944293956",
+      "body_sha256": "107991d4435fafb81f51f7dea40415b99a5ed0e4d917bbfee7870119e95fc48e",
+      "nickname": "晚不安",
+      "useful": 15,
+      "published": "2026-11-02T01:23:18+08:00"
+    },
+    {
+      "key": "4973905637",
+      "body_sha256": "478c81cf65e6cae9727337d375796db52e883ca0ce617158bb2f354646017dcb",
+      "nickname": "qfwfq",
+      "useful": 16,
+      "published": "2026-10-25T04:33:25+08:00"
+    },
+    {
+      "key": "4952433640",
+      "body_sha256": "f4010169b33f5282130838be8f18c5e67fcd5341d796ef686ac728055605db6d",
+      "nickname": "格一",
+      "useful": 14,
+      "published": "2026-10-19T11:15:27+08:00"
+    }
+  ]
+}

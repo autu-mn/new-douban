@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1308575",
+  "file": "movie-1308575.jpg",
+  "sha256": "4befdbc1fa4078225b46583b56a8b1f57745b3f2ce5d5d3b009a2f7f24259083",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/wGfHXN9IitbrRrqMAFLYtDUERtP.jpg",
+  "page": "https://www.themoviedb.org/movie/44708",
+  "matched_by": "tt0333764",
+  "label": "Blue Gate Crossing",
+  "observed": "2026-12-30T01:28:39+08:00"
+}

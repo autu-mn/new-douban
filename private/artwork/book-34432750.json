@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "34432750",
+  "file": "book-34432750.jpg",
+  "sha256": "88dd743592696430335634b8c8ac3ecda08775da257d2dda7af7ad3bb2ecdfab",
+  "width": 291,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/702/702013959.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787020139590",
+  "matched_by": "9787020139590",
+  "label": "額爾古納河右岸（簡體書）",
+  "observed": "2026-12-29T21:37:57+08:00"
+}

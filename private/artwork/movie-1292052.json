@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1292052",
+  "file": "movie-1292052.jpg",
+  "sha256": "855276f3b7e38323d32333e5534b6a67c81630e1820ef0b2c08d36a03e0ee802",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/lyQBXzOQSuE59IsHyhrp0qIiPAz.jpg",
+  "page": "https://www.themoviedb.org/movie/278",
+  "matched_by": "tt0111161",
+  "label": "The Shawshank Redemption",
+  "observed": "2026-12-29T21:39:54+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1291870",
+  "file": "movie-1291870.jpg",
+  "sha256": "e0cf1147346f2308d64ce45d32e3b19d63fc1880c2cfdf4b8684ad8ff716a3c3",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/iTNHwO896WKkaoPtpMMS74d8VNi.jpg",
+  "page": "https://www.themoviedb.org/movie/380",
+  "matched_by": "tt0095953",
+  "label": "Rain Man",
+  "observed": "2026-12-29T21:41:07+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37491978",
+  "file": "book-37491978.jpg",
+  "sha256": "33e1cf80eacd75b927386dc67e1a8e8b65f8ccfdbddd3212980e83952cada5ae",
+  "width": 270,
+  "height": 351,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/07/07/ae065527-b260-49c5-b8db-bb7be723a30b.jpg",
+  "page": "https://neodb.social/book/3ybbyfuaxX515uBtBhsP7s",
+  "matched_by": "9787218187495",
+  "label": "品味与阶层",
+  "observed": "2026-12-30T01:34:27+08:00"
+}

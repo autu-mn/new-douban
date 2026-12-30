@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38552193",
+  "source": "https://book.douban.com/subject/38552193/comments/",
+  "observed": "2026-12-29T21:35:30+08:00",
+  "items": [
+    {
+      "key": "4962838858",
+      "body_sha256": "92a5fcf98cb5d684785e079041874a3ae80e0c0298ecce5e95e24b95c379f08d",
+      "nickname": "Goth2Boss",
+      "useful": 66,
+      "published": "2026-10-10T21:54:06+08:00"
+    },
+    {
+      "key": "4946271379",
+      "body_sha256": "c78a634b997915c6e4fa8ff73433e206d92812dc9e7f759f0a09fe25309a209d",
+      "nickname": "蚂蚁君",
+      "useful": 22,
+      "published": "2026-10-13T12:10:38+08:00"
+    },
+    {
+      "key": "4967072080",
+      "body_sha256": "85b5057dc47a789511e724bf5122d41041c860be3390662feb8c62db39869361",
+      "nickname": "Apple.",
+      "useful": 10,
+      "published": "2026-10-26T02:00:57+08:00"
+    },
+    {
+      "key": "4962369104",
+      "body_sha256": "19b4c06aaac8d3ee358a323acf5a217d276ba4c96a96284b26ae8934c8de5845",
+      "nickname": "苏民",
+      "useful": 7,
+      "published": "2026-11-02T02:10:07+08:00"
+    },
+    {
+      "key": "4995623873",
+      "body_sha256": "4b22e8b978d2aa31f3aecae541edcd770ca9caa495a9e0a6c46894f8b3139d76",
+      "nickname": "Calamansi",
+      "useful": 5,
+      "published": "2026-12-21T22:48:44+08:00"
+    },
+    {
+      "key": "4971047408",
+      "body_sha256": "b4c56feb7b54ef2f6d0eec735870737ad72400c9723febabd15132ed66cf7036",
+      "nickname": "粟冰箱",
+      "useful": 6,
+      "published": "2026-11-09T20:16:59+08:00"
+    },
+    {
+      "key": "4961951168",
+      "body_sha256": "d8ddfab49d28ea279dffad655c8747adb094d729dbe68503c09b24bcc9fdc17a",
+      "nickname": "像何首乌一样",
+      "useful": 4,
+      "published": "2026-12-08T23:23:46+08:00"
+    },
+    {
+      "key": "4964762165",
+      "body_sha256": "f35eebe01048ef75014471d23cb776d944d72bc24701b656855ff61f9ac7bed2",
+      "nickname": "闻夕felicity",
+      "useful": 4,
+      "published": "2026-10-25T21:27:22+08:00"
+    },
+    {
+      "key": "4949006194",
+      "body_sha256": "8d508cd87e58a8bb61b2b9cf54975b7792807d92e9ff1675a499727e8148bda7",
+      "nickname": "酒渍荔枝",
+      "useful": 4,
+      "published": "2026-11-23T14:15:15+08:00"
+    },
+    {
+      "key": "4970331217",
+      "body_sha256": "012d9ddebec724d22b6c133cbbb88d71e40d210d4740aa623756a2042f5e56f5",
+      "nickname": "雾",
+      "useful": 5,
+      "published": "2026-12-04T16:51:23+08:00"
+    },
+    {
+      "key": "4971103774",
+      "body_sha256": "69e8ad9e732f86c3991c9c704d98cf24253a3c174ff2461cfb0c03f560587831",
+      "nickname": "NSBetter",
+      "useful": 5,
+      "published": "2026-11-19T19:09:57+08:00"
+    },
+    {
+      "key": "4971036091",
+      "body_sha256": "b40505b2718c71b71b685b976d84255d7304fc8685e529a9a7477dc117fac26a",
+      "nickname": "懋",
+      "useful": 3,
+      "published": "2026-12-03T21:53:40+08:00"
+    }
+  ]
+}

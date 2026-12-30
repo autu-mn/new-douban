@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "6786002",
+  "file": "movie-6786002.jpg",
+  "sha256": "560836c091c3308c49f8ae4fb862fcb24e8a1cbe87ed73822e487df33d8d3043",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/323BP0itpxTsO0skTwdnVmf7YC9.jpg",
+  "page": "https://www.themoviedb.org/movie/77338",
+  "matched_by": "tt1675434",
+  "label": "The Intouchables",
+  "observed": "2026-12-29T21:40:17+08:00"
+}

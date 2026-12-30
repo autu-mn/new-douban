@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "2365260",
+  "file": "movie-2365260.jpg",
+  "sha256": "07dee023c3c9c4fb02f1f4db3236e4f35ebf663d6c593540286dc04d1f35d206",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/7ntWiqcLBah2QbRu0yfvgTCTc0R.jpg",
+  "page": "https://www.themoviedb.org/movie/56295",
+  "matched_by": "tt1152282",
+  "label": "Love of Siam",
+  "observed": "2026-12-29T21:42:12+08:00"
+}

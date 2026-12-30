@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "35143790",
+  "file": "book-35143790.jpg",
+  "sha256": "5c39748aff474b6ba55e9b0ea9caa631f570998fad73ab45d060511b9ab5597a",
+  "width": 299,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/720/720116169.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787201161693",
+  "matched_by": "9787201161693",
+  "label": "蛤蟆先生去看心理醫生（簡體書）",
+  "observed": "2026-12-29T21:38:36+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38501911",
+  "file": "book-38501911.jpg",
+  "sha256": "c4260b146dc21a28765325cee06b158d9fb6c541a5105ffdc073d7ea86916280",
+  "width": 476,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/722/722224766.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787222247666",
+  "matched_by": "9787222247666",
+  "label": "橢圓形午後（簡體書）",
+  "observed": "2026-12-29T21:39:05+08:00"
+}

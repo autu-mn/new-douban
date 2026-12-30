@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "36832093",
+  "file": "book-36832093.jpg",
+  "sha256": "abcb673fcee0d676b52d92c42d516fa744bde79896a378e34be16c6fecbe0ce3",
+  "width": 1080,
+  "height": 1553,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/book/2026/02/19/03af1aed-deb6-44bb-84ec-d45647a9ab4d.jpg",
+  "page": "https://neodb.social/book/4RtMiJANcNR4qfJi6Cy200",
+  "matched_by": "9787505758513",
+  "label": "方舟",
+  "observed": "2026-12-30T01:36:07+08:00"
+}

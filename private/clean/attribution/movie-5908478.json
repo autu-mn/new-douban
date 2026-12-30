@@ -1,0 +1,92 @@
+{
+  "kind": "movie",
+  "subject_id": "5908478",
+  "source": "https://movie.douban.com/subject/5908478/comments/",
+  "observed": "2026-12-30T22:12:42+08:00",
+  "items": [
+    {
+      "key": "473677909",
+      "body_sha256": "0c355f89d495a24269d59d7a33e2bb1d7df52195334d3fa56bb63634429db0f4",
+      "nickname": "战国客",
+      "useful": 1489,
+      "published": "2011-12-25T17:23:51+08:00"
+    },
+    {
+      "key": "392692798",
+      "body_sha256": "a8faa48dae6efbdb4d6dd1237eee6d5e7dfc633f2a51dcb944e7067fb4af535e",
+      "nickname": "子云在美国",
+      "useful": 3561,
+      "published": "2011-05-20T16:36:55+08:00"
+    },
+    {
+      "key": "392077379",
+      "body_sha256": "07b0b4b3c92533e54b4e14ad51f62bbd3e7868d36290263c5d7e28fb9a39571a",
+      "nickname": "暗黑料理厨师长",
+      "useful": 1861,
+      "published": "2011-05-18T22:47:32+08:00"
+    },
+    {
+      "key": "396062074",
+      "body_sha256": "4b7f7b7a3abf90153db32a232515c8c1ca5c728bda379cf05706b9823560a58a",
+      "nickname": "seymour",
+      "useful": 1453,
+      "published": "2011-05-28T12:57:17+08:00"
+    },
+    {
+      "key": "392179711",
+      "body_sha256": "4cc4696b6acae242771effeba4bac3e409f5b2233d61416d4fc2620d3528ed10",
+      "nickname": "了吧唧",
+      "useful": 1407,
+      "published": "2011-05-19T09:55:56+08:00"
+    },
+    {
+      "key": "393314841",
+      "body_sha256": "c270ae270a83b5a928918fdc85f553cd69a0dc7e2c111ad0fe0e5191911fdabe",
+      "nickname": "给我只熊猫",
+      "useful": 1384,
+      "published": "2011-05-21T22:17:06+08:00"
+    },
+    {
+      "key": "390507068",
+      "body_sha256": "895a80d54018bc91f467a652ebcf9d4583994acd13e9d2ce69ec90d9bd776dcc",
+      "nickname": "Q。",
+      "useful": 922,
+      "published": "2011-05-15T03:36:39+08:00"
+    },
+    {
+      "key": "390819351",
+      "body_sha256": "da63fc5ff8215e4c6aa226f7e0e01519c1c048f2ba6cce3789e71db44a40cab9",
+      "nickname": "Augentropfen",
+      "useful": 804,
+      "published": "2011-05-15T20:26:54+08:00"
+    },
+    {
+      "key": "393615307",
+      "body_sha256": "1db308e98c3e06300c83963c6d46ddf38f2d086193bdb3f26958aeb69ab2f4c8",
+      "nickname": "米哑，",
+      "useful": 625,
+      "published": "2011-05-22T15:15:09+08:00"
+    },
+    {
+      "key": "391905479",
+      "body_sha256": "a376a256357459f9025c02c29ad89505641b865bc67e43392133f6a0e939fcb8",
+      "nickname": "迈特锡",
+      "useful": 590,
+      "published": "2011-05-18T15:33:29+08:00"
+    },
+    {
+      "key": "356392112",
+      "body_sha256": "2949400e35ee9c83d102370108a3f34772eb33a21d15b77e1bdb4c34edacc5e1",
+      "nickname": "AprilSong",
+      "useful": 332,
+      "published": "2011-05-24T21:25:46+08:00"
+    },
+    {
+      "key": "453897956",
+      "body_sha256": "cd928f1db0aea6c3ab827dc2acc666f26c8bb35683f6782410c786432a681deb",
+      "nickname": "柚柚",
+      "useful": 319,
+      "published": "2011-11-05T08:16:31+08:00"
+    }
+  ]
+}

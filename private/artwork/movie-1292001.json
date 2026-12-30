@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1292001",
+  "file": "movie-1292001.jpg",
+  "sha256": "26008c5d2254dbe83826ab9e209301bada25e3efcc2fccdc012413fec897a397",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/iOcbJ5pxokOPDRgieVDbsFMrCc6.jpg",
+  "page": "https://www.themoviedb.org/movie/10376",
+  "matched_by": "tt0120731",
+  "label": "The Legend of 1900",
+  "observed": "2026-12-29T21:39:56+08:00"
+}

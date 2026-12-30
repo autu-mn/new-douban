@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1849031",
+  "file": "movie-1849031.jpg",
+  "sha256": "3ae295e8b2006eea8459aea1c522f94b6ca5d75d91d3ea6c389e589a0f4cdb6b",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/kTdG9wKnREyjK6nlFDNmpe7wlIK.jpg",
+  "page": "https://www.themoviedb.org/movie/1402",
+  "matched_by": "tt0454921",
+  "label": "The Pursuit of Happyness",
+  "observed": "2026-12-29T21:40:26+08:00"
+}

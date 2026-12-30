@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1862151",
+  "file": "movie-1862151.jpg",
+  "sha256": "3c6666c8858ea64337ef9c4379f7d8a1c6ba33dee3972a000bb0bdfbc657fca0",
+  "width": 342,
+  "height": 456,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/9ZUy3Yr5Cctg8w26RsTeBNa3fbK.jpg",
+  "page": "https://www.themoviedb.org/movie/45380",
+  "matched_by": "tt0843270",
+  "label": "Crazy Stone",
+  "observed": "2026-12-29T21:42:19+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1291549",
+  "file": "movie-1291549.jpg",
+  "sha256": "211d5f95be0f8b69c5d7dad9e39f4b3cebb9949f77d7688ed66ff688555a5d06",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/zsWq5fa4Db7im4a3QnkoOns6782.jpg",
+  "page": "https://www.themoviedb.org/movie/5528",
+  "matched_by": "tt0372824",
+  "label": "The Chorus",
+  "observed": "2026-12-29T21:40:01+08:00"
+}

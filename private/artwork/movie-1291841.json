@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1291841",
+  "file": "movie-1291841.jpg",
+  "sha256": "21baec47feb2d42ad3819d8886b0a5df56ae3b2127a2eb3c7f6c0743778bd7b6",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/rPdtLWNsZmAtoZl9PK7S2wE3qiS.jpg",
+  "page": "https://www.themoviedb.org/movie/238",
+  "matched_by": "tt0068646",
+  "label": "The Godfather",
+  "observed": "2026-12-29T21:37:13+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37270343",
+  "file": "book-37270343.jpg",
+  "sha256": "1ba575b0a150b57625482ba6277d907f71e00efebe604186cec2fdb0b13f6b27",
+  "width": 300,
+  "height": 390,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/710/710117070.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787101170702",
+  "matched_by": "9787101170702",
+  "label": "西遊記(修訂本)(全2冊)（簡體書）",
+  "observed": "2026-12-29T21:37:03+08:00"
+}

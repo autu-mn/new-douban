@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38490032",
+  "observed": "2026-12-30T02:07:47+08:00",
+  "source": "https://book.douban.com/subject/38490032/comments/",
+  "items": [
+    {
+      "key": "4963175378",
+      "body_sha256": "3a4920c0b2bd09c1470dbe0cebc2f1b0e0cddf87dbfdbdaab6e8302ccd546e1c",
+      "nickname": "进击的世间师",
+      "useful": 10,
+      "published": "2026-10-11T10:44:51+08:00"
+    },
+    {
+      "key": "4971980435",
+      "body_sha256": "a548c4e81a57fb9abb360494f5630d754e5003a4b1bfc8c6fc7c1da48536c6bf",
+      "nickname": "尤小澜",
+      "useful": 7,
+      "published": "2026-10-22T22:21:15+08:00"
+    },
+    {
+      "key": "4960646926",
+      "body_sha256": "5afeebf6678b2fd01da9f6c934474e99af495666abc325a7d1888d06b876d802",
+      "nickname": "之易",
+      "useful": 3,
+      "published": "2026-10-27T16:16:47+08:00"
+    },
+    {
+      "key": "4978972030",
+      "body_sha256": "026c315d111950347f264c05f114ef76805b3d738ed88ed56aebc5642e31a4d3",
+      "nickname": "blueshadow",
+      "useful": 1,
+      "published": "2026-12-05T10:49:11+08:00"
+    },
+    {
+      "key": "4968789020",
+      "body_sha256": "ed8a4b309544089718276d827c170c581165bb8a1336ad6480408d434113b4ba",
+      "nickname": "一只大鱼",
+      "useful": 1,
+      "published": "2026-10-29T09:20:21+08:00"
+    },
+    {
+      "key": "4992715500",
+      "body_sha256": "a1787a9311c0f41670adc73593cfa309f77014a1bf2d110aff7d341d3ccf1a62",
+      "nickname": "dustlike",
+      "useful": 1,
+      "published": "2026-11-29T04:56:41+08:00"
+    },
+    {
+      "key": "4954251068",
+      "body_sha256": "57de8c13e252c5553f2301259bf7a4754c9d7c85ed19d88a8cf44218dbca791b",
+      "nickname": "回到黑格尔",
+      "useful": 0,
+      "published": "2026-11-01T15:15:26+08:00"
+    },
+    {
+      "key": "4994110366",
+      "body_sha256": "3f195436c2b309ff03983731eb1ca5896abdea657a51a22b8f108ef890440cf7",
+      "nickname": "王三皮",
+      "useful": 0,
+      "published": "2026-12-06T19:16:44+08:00"
+    },
+    {
+      "key": "4980556621",
+      "body_sha256": "e0dca2fdfddd9fef2f274d3e5244489b1c1c9c3ef09c4c05417f6ef9f4e333ba",
+      "nickname": "特别丧",
+      "useful": 0,
+      "published": "2026-12-05T13:19:16+08:00"
+    },
+    {
+      "key": "4967104480",
+      "body_sha256": "10d92e8a560ab2c15a9384b04479b6b157f3f853d4081025e88e3ade4b5f01bd",
+      "nickname": "爱酱",
+      "useful": 0,
+      "published": "2026-12-26T20:36:15+08:00"
+    },
+    {
+      "key": "4964697430",
+      "body_sha256": "a485aef2df9bac5137bc9bb385e46bbf9c959d4f41195e51cd7f567c4971dcea",
+      "nickname": "OOOrange",
+      "useful": 0,
+      "published": "2026-10-21T08:05:19+08:00"
+    },
+    {
+      "key": "4998549845",
+      "body_sha256": "14632499088210bce9e8dec947bdd6e173f5538aa44c4d858a9f098a1c7b0abf",
+      "nickname": "秀逗君",
+      "useful": 0,
+      "published": "2026-11-26T16:52:47+08:00"
+    }
+  ]
+}

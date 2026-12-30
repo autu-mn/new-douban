@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1959195",
+  "file": "movie-1959195.jpg",
+  "sha256": "0061f5e00c1bdf22bcd4ddb740af8a7a7463939449fff09fbfdcac6a3ac0e4e8",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/3g5oG4bQCC4sk9DkVQACK89fa7Y.jpg",
+  "page": "https://www.themoviedb.org/movie/31743",
+  "matched_by": "tt0093132",
+  "label": "Hachiko",
+  "observed": "2026-12-29T21:40:24+08:00"
+}

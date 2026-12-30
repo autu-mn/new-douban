@@ -1,0 +1,503 @@
+@media (max-width: 1190px) {
+  .mast {
+    gap: 19px;
+  }
+  nav {
+    gap: 18px;
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr) 270px;
+    gap: 32px;
+  }
+  .tiles {
+    gap: 15px;
+  }
+  .feature {
+    min-height: 265px;
+  }
+  .story {
+    width: 48%;
+  }
+  .story p {
+    font-size: 15px;
+  }
+  .session {
+    gap: 8px;
+  }
+  .session .solid {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 1050px) {
+  .mast {
+    gap: 14px;
+  }
+  nav {
+    gap: 13px;
+  }
+  .mast .brand {
+    font-size: 21px;
+    flex-wrap: nowrap;
+    max-width: none;
+  }
+  .brand img {
+    width: 30px;
+  }
+  .mast .brand:after {
+    display: none;
+  }
+  #quick input {
+    font-size: 13px;
+    padding-left: 12px;
+  }
+  .columns {
+    gap: 26px;
+  }
+  .tiles {
+    gap: 13px;
+  }
+  .sectionTitle h2 {
+    font-size: 21px;
+  }
+  .story h1 {
+    font-size: 43px;
+  }
+  .feature {
+    min-height: 235px;
+  }
+  .piece {
+    height: 73%;
+  }
+  .piece + .piece {
+    height: 70%;
+  }
+}
+@media (max-width: 960px) {
+  .wrap {
+    width: 92%;
+  }
+  .mast {
+    flex-wrap: wrap;
+    padding: 12px 0 0;
+    gap: 4px 18px;
+  }
+  nav {
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 0;
+  }
+  nav a {
+    line-height: 46px;
+  }
+  #quick {
+    max-width: 330px;
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .columns aside {
+    margin-top: 4px;
+  }
+  .library {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .story {
+    padding: 24px 0 24px 4%;
+  }
+  .story h1 {
+    font-size: 39px;
+    margin: 6px 0;
+  }
+  .story p {
+    line-height: 1.65;
+  }
+  .choices {
+    margin-top: 14px;
+  }
+  .choices a {
+    padding: 5px 10px;
+    font-size: 14px;
+  }
+  .feature {
+    min-height: 220px;
+  }
+  .pair {
+    right: 8%;
+    width: 38%;
+  }
+  .piece {
+    height: 70%;
+  }
+  .piece + .piece {
+    height: 67%;
+  }
+}
+@media (min-width: 581px) and (max-width: 960px) {
+  .mast .brand[data-mode]:not([data-mode=""]):after {
+    display: block;
+    font-size: 11px;
+    width: auto;
+    margin-left: 4px;
+  }
+}
+@media (max-width: 730px) {
+  .feature {
+    min-height: 205px;
+    margin: 18px 0 24px;
+  }
+  .story {
+    width: 51%;
+  }
+  .story h1 {
+    font-size: 32px;
+  }
+  .choices {
+    gap: 7px;
+  }
+  .choices a {
+    min-height: 36px;
+    font-size: 13px;
+  }
+  .choices .ic {
+    display: none;
+  }
+  .theme,
+  .story p {
+    font-size: 13px;
+  }
+  .piece {
+    height: auto;
+    width: 49%;
+  }
+  .piece + .piece {
+    height: auto;
+    width: 49%;
+  }
+  .piece img {
+    width: 100%;
+    height: auto;
+  }
+  .tiles {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px 14px;
+  }
+  .rail .tile:nth-child(5) {
+    display: none;
+  }
+  .tile b {
+    font-size: 15px;
+  }
+  .rankRow {
+    grid-template-columns: 30px 55px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+  .rankRow strong {
+    font-size: 22px;
+  }
+  .distribution {
+    gap: 6px;
+  }
+  .row {
+    gap: 10px;
+  }
+  .row .inline {
+    flex-direction: column;
+    gap: 0;
+  }
+  .heading {
+    margin: 24px 0 16px;
+  }
+  .heading h1,
+  .welcome h1 {
+    font-size: 26px;
+  }
+  .subnav {
+    gap: 14px;
+  }
+  .subnav a {
+    font-size: 15px;
+  }
+  .guide {
+    padding: 18px;
+  }
+}
+@media (max-width: 580px) {
+  .mast {
+    gap: 6px;
+    justify-content: space-between;
+  }
+  .mast .session {
+    margin-left: auto;
+    gap: 10px;
+  }
+  .mast .brand {
+    font-size: 20px;
+    gap: 6px;
+    flex-wrap: wrap;
+    max-width: 105px;
+    line-height: 1.2;
+  }
+  .mast .brand[data-mode]:not([data-mode=""]):after {
+    display: block;
+    font-size: 11px;
+    text-align: left;
+    padding-left: 34px;
+  }
+  #quick {
+    flex: 0 0 100%;
+    order: 3;
+    max-width: 100%;
+    margin: 5px 0 0;
+  }
+  nav {
+    gap: 0;
+  }
+  nav a {
+    font-size: 14px;
+    line-height: 41px;
+  }
+  .session .solid {
+    font-size: 13px;
+  }
+  .feature {
+    min-height: 0;
+    margin: 14px 0 22px;
+    background-size: 138% 100%;
+    background-position: 55% 50%;
+    border-radius: 10px;
+  }
+  .story {
+    width: 54%;
+    padding: 18px 0 19px 15px;
+  }
+  .story p {
+    font-size: 12px;
+    color: #20463f;
+    min-height: 40px;
+  }
+  .theme {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .theme .ic {
+    width: 16px;
+    height: 16px;
+  }
+  .story h1 {
+    font-size: 28px;
+    margin: 6px 0;
+  }
+  .choices a {
+    padding: 5px 8px;
+    font-size: 12px;
+    min-height: 32px;
+  }
+  .choices {
+    gap: 5px;
+    margin-top: 10px;
+    white-space: nowrap;
+  }
+  .pair {
+    width: 42%;
+    right: 3%;
+    top: -4%;
+  }
+  .piece,
+  .piece + .piece {
+    width: 52%;
+  }
+  .dots {
+    right: 10px;
+    bottom: 3px;
+  }
+  .dots button:before {
+    width: 6px;
+    height: 6px;
+  }
+  .dots [aria-pressed="true"]:before {
+    width: 17px;
+  }
+  .tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px 12px;
+  }
+  .rail .tile:nth-child(n + 4) {
+    display: none;
+  }
+  .rail + .rail,
+  aside .rail {
+    margin-top: 22px;
+  }
+  .sectionTitle {
+    margin-bottom: 12px;
+    gap: 5px;
+  }
+  .sectionTitle h2 {
+    font-size: 19px;
+  }
+  .sectionTitle a,
+  .sectionTitle button {
+    font-size: 13px;
+  }
+  .tile b {
+    margin-top: 6px;
+    font-size: 14px;
+  }
+  .tile small {
+    font-size: 12px;
+  }
+  .tileScore {
+    font-size: 13px;
+  }
+  .line {
+    flex-wrap: wrap;
+  }
+  .marks button {
+    padding-inline: 10px;
+  }
+  .tags a {
+    font-size: 13px;
+  }
+  .rankRow {
+    grid-template-columns: 22px 48px minmax(0, 1fr) auto;
+    gap: 7px;
+  }
+  .rankRow img {
+    height: 73px;
+  }
+  .rankRow h3 {
+    font-size: 15px;
+  }
+  .rankRow em,
+  .rankRow strong {
+    font-size: 20px;
+  }
+  .rankRow strong small {
+    display: block;
+    text-align: right;
+  }
+  .distribution {
+    font-size: 12px;
+    gap: 2px 8px;
+  }
+  .rankRow > div {
+    display: contents;
+  }
+  .rankRow h3 {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: start;
+  }
+  .rankRow > div > small {
+    grid-column: 3;
+    grid-row: 2;
+  }
+  .rankRow .distribution {
+    grid-column: 3/5;
+    grid-row: 3;
+  }
+  .rankRow > a,
+  .rankRow > em,
+  .rankRow > strong {
+    grid-row: 1/3;
+  }
+  .rankRow > strong {
+    grid-column: 4;
+  }
+  .finder {
+    padding: 12px;
+  }
+  .finder input,
+  .finder input[type="number"] {
+    min-width: 110px;
+    flex: 1 1 42%;
+    font-size: 13px;
+    padding: 8px;
+  }
+  .summary {
+    font-size: 14px;
+  }
+  .summary small {
+    width: 100%;
+  }
+  .switch > :is(button, a) {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .row .avatar {
+    height: 36px;
+    width: 36px;
+  }
+  .row .outline {
+    font-size: 13px;
+    padding: 3px 10px;
+    min-height: 34px;
+  }
+  .subnav {
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .subnav a {
+    font-size: 14px;
+  }
+  .number small {
+    margin: 0;
+  }
+  #threshold {
+    gap: 8px;
+  }
+  #threshold input {
+    max-width: 62px;
+  }
+  .heading h1 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 370px) {
+  .headline h1 {
+    font-size: 22px;
+  }
+  .headline h1 span {
+    display: block;
+    margin-top: 5px;
+  }
+  .wrap {
+    width: 94%;
+  }
+  .mast .brand {
+    font-size: 18px;
+    max-width: 92px;
+  }
+  .mast .session {
+    gap: 5px;
+  }
+  .session .solid {
+    padding: 4px 7px;
+  }
+  .story {
+    padding-left: 9px;
+  }
+  .story h1 {
+    font-size: 24px;
+  }
+  .choices a {
+    padding: 5px;
+  }
+  .sectionTitle button:not(.switch button) {
+    margin-right: 4px;
+  }
+  .marks button {
+    padding-inline: 7px;
+  }
+  .reviews .tabs {
+    gap: 10px;
+  }
+  .tiles {
+    gap: 12px 9px;
+  }
+  .subnav a {
+    font-size: 13px;
+  }
+}

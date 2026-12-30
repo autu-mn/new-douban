@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37938902",
+  "file": "book-37938902.jpg",
+  "sha256": "e48adcb471d324245138c3318125ef9910538da2026ef6f6ac19553d76246b22",
+  "width": 476,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/750/750576229.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787505762299",
+  "matched_by": "9787505762299",
+  "label": "地雷格力高（簡體書）",
+  "observed": "2026-12-29T21:39:32+08:00"
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="site-kind" content="__SITE_KIND__" />
+    <title>新豆瓣 · 电影与图书</title>
+    <link rel="icon" href="/assets/logo.svg" />
+    <link rel="stylesheet" href="/assets/details.css" />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/mobile.css" />
+    <script type="module" src="/assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="#home"
+          ><img src="/assets/logo.svg" width="39" height="35" alt="" />新豆瓣</a
+        >
+        <nav aria-label="主导航">
+          <a href="#home">首页</a><a href="#browse?kind=movie">电影</a
+          ><a href="#browse?kind=book">图书</a><a href="#rank">高分榜</a><a href="#people">社区</a
+          ><a href="#me">我的</a>
+        </nav>
+        <form id="quick" role="search">
+          <input
+            aria-label="搜索作品"
+            type="search"
+            name="q"
+            maxlength="120"
+            placeholder="搜索电影、图书或 ISBN"
+          /><button aria-label="搜索">
+            <svg class="ic" viewBox="0 0 24 24">
+              <circle cx="10" cy="10" r="7" />
+              <path d="M15 15l6 6" />
+            </svg>
+          </button>
+        </form>
+        <div id="session" class="session"></div>
+      </div>
+    </header>
+    <main class="wrap" id="main" tabindex="-1"><p class="empty">正在打开作品库…</p></main>
+    <footer class="wrap">
+      <span id="mode"></span><a href="/relations" target="_blank" rel="noopener">数据库关系图 ↗</a>
+    </footer>
+    <dialog id="pop" aria-labelledby="popname">
+      <div class="dialoghead">
+        <h2 id="popname"></h2>
+        <button data-act="close" aria-label="关闭">×</button>
+      </div>
+      <div id="panel"></div>
+      <div id="problem" class="error" role="alert"></div>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
+</html>

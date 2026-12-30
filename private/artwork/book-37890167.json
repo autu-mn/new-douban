@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37890167",
+  "file": "book-37890167.jpg",
+  "sha256": "e045bda10706300137fb37a3254b1f33fffab26e3338f6257bac022d78e713e6",
+  "width": 285,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/755/755133190.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787551331906",
+  "matched_by": "9787551331906",
+  "label": "天色已晚（簡體書）",
+  "observed": "2026-12-29T21:38:40+08:00"
+}

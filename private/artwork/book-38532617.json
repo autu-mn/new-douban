@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38532617",
+  "file": "book-38532617.webp",
+  "sha256": "de74ce2d367529b3ebe0cbcf22413324a101c4028114f3cf9b6af8b97a53c499",
+  "width": 270,
+  "height": 395,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/11/26/3bbea373-29cc-4003-a922-0b1cae4d5756.webp",
+  "page": "https://neodb.social/book/0alrpQ5fURAgbsVdUo83J2",
+  "matched_by": "9787213124495",
+  "label": "地图谜案",
+  "observed": "2026-12-30T01:36:11+08:00"
+}

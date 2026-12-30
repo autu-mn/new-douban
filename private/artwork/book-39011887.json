@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "39011887",
+  "file": "book-39011887.webp",
+  "sha256": "f44a8d4e6e4722b35cd8e93cc5bc2426f207a4ca1c2e0a4dbe8fd2c10129658c",
+  "width": 270,
+  "height": 385,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/12/11/0444c6cd-ac53-4523-b6a4-79d63347a1c3.webp",
+  "page": "https://neodb.social/book/67f4BxPqHWlclcwbnETfBc",
+  "matched_by": "9787208194922",
+  "label": "暗涌",
+  "observed": "2026-12-30T01:33:57+08:00"
+}

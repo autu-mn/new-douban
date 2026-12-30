@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37147122",
+  "file": "book-37147122.jpg",
+  "sha256": "a933781e7aae4be7c709c2cbbaeac019356117904c764d580c04cb5e17a4357f",
+  "width": 475,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/754/754269176.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787542691767",
+  "matched_by": "9787542691767",
+  "label": "隱蔽嫌疑人（簡體書）",
+  "observed": "2026-12-29T21:39:17+08:00"
+}

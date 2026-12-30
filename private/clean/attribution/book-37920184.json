@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "37920184",
+  "source": "https://book.douban.com/subject/37920184/comments/",
+  "observed": "2026-12-29T21:36:18+08:00",
+  "items": [
+    {
+      "key": "4712120663",
+      "body_sha256": "06d3b410b79fb0fcf5a0f3430b515513b569211d09cd0ef82351f8856c3170ab",
+      "nickname": "努力学习的某喵",
+      "useful": 262,
+      "published": "2026-01-30T23:37:20+08:00"
+    },
+    {
+      "key": "4741531462",
+      "body_sha256": "84b8ce3dda7062d30cd95bfab2db77097ff19cd36d06b88e15fac0594748f1af",
+      "nickname": "safin",
+      "useful": 224,
+      "published": "2026-02-02T22:22:45+08:00"
+    },
+    {
+      "key": "4765000136",
+      "body_sha256": "5e19ccb1ea77c6c70446272c5b4c64c3aa56894181b69d356be14d0608f8264d",
+      "nickname": "蔓",
+      "useful": 157,
+      "published": "2026-02-08T20:32:55+08:00"
+    },
+    {
+      "key": "4759270824",
+      "body_sha256": "ca6cd875d7f1b2e879faef691fd7a99656ad619534e7d1524a4841affa3c94e7",
+      "nickname": "五月阿隆",
+      "useful": 92,
+      "published": "2026-02-01T21:02:03+08:00"
+    },
+    {
+      "key": "4760872990",
+      "body_sha256": "e5b6aa14c79c4e7754a4cec80249e46c641f22621f591742bce8fd0d0efd4542",
+      "nickname": "dyfghug",
+      "useful": 97,
+      "published": "2026-02-03T21:04:58+08:00"
+    },
+    {
+      "key": "4739116739",
+      "body_sha256": "fd8b73621b6eef78d71bfc4522fa81b94a445bb09d88c82843f573bcb5c8e62c",
+      "nickname": "Cambrian",
+      "useful": 44,
+      "published": "2026-02-09T01:22:29+08:00"
+    },
+    {
+      "key": "4760063677",
+      "body_sha256": "191e840730fc8d295cc80984622b61ebd40823c49a0a67da873d59db41c3c7e0",
+      "nickname": "momo",
+      "useful": 60,
+      "published": "2026-02-02T20:22:02+08:00"
+    },
+    {
+      "key": "4769980503",
+      "body_sha256": "a17a82195306725de5c4493a64d0b9276bcf3506436123a74e5e4a0ea88e442d",
+      "nickname": "冷公",
+      "useful": 40,
+      "published": "2026-02-14T22:56:22+08:00"
+    },
+    {
+      "key": "4769698666",
+      "body_sha256": "39b7e25bad38a445abf6bcc5da2477c1a2c89d2bdf20d0f7d1a00922334f1ce3",
+      "nickname": "PadaLiang",
+      "useful": 38,
+      "published": "2026-02-14T17:41:36+08:00"
+    },
+    {
+      "key": "4749378070",
+      "body_sha256": "170e6dbcf7f3cb41f5a47f16f776ab69e116c2001e33dc4700b11d42b74a7eae",
+      "nickname": "贝里席公爵",
+      "useful": 39,
+      "published": "2026-01-21T08:29:49+08:00"
+    },
+    {
+      "key": "4754788721",
+      "body_sha256": "fc00b795ec53c322783fab7eefe36ec687eae26beb8b23c51701588be90b1531",
+      "nickname": "渡边",
+      "useful": 24,
+      "published": "2026-02-26T16:55:26+08:00"
+    },
+    {
+      "key": "4762515699",
+      "body_sha256": "b96e885d93713f2b565de49e2afe3f63b02f0c0bdadf39898b750cf97be70e4b",
+      "nickname": "青阳",
+      "useful": 37,
+      "published": "2026-02-05T22:57:52+08:00"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "action": "verify_only",
+  "results": [
+    {
+      "kind": "book",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    },
+    {
+      "kind": "movie",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38232273",
+  "source": "https://book.douban.com/subject/38232273/comments/",
+  "observed": "2026-12-29T21:35:00+08:00",
+  "items": [
+    {
+      "key": "4815331733",
+      "body_sha256": "f0371f20d638df64fcb6c61efe3fb6c58dfcf972e172a48be433e519faf407dc",
+      "nickname": "坍缩荞麦馍粒子",
+      "useful": 5,
+      "published": "2026-04-10T00:32:30+08:00"
+    },
+    {
+      "key": "4804184190",
+      "body_sha256": "2844e09e4258507030cd973aecb47e19a7aafa0f87806f9232862e0268f42ef6",
+      "nickname": "M&M",
+      "useful": 4,
+      "published": "2026-03-27T18:52:54+08:00"
+    },
+    {
+      "key": "4804181019",
+      "body_sha256": "c0498bacb6a004b184900721731aedf03a4b88fa3864adcc410acf93c8ecad00",
+      "nickname": "kiwi",
+      "useful": 4,
+      "published": "2026-03-27T18:46:51+08:00"
+    },
+    {
+      "key": "4849573763",
+      "body_sha256": "47b381dca4d6f69c4c356d2ee3015395fea22c571ea5f21950a3cefe8a0f3587",
+      "nickname": "林天睐",
+      "useful": 2,
+      "published": "2026-05-27T06:20:43+08:00"
+    },
+    {
+      "key": "4820358455",
+      "body_sha256": "796507a59e0a2450e6a0a2f74a0e46de0957a4dedc3fc1f54d620c0a53705554",
+      "nickname": "某猫",
+      "useful": 1,
+      "published": "2026-05-07T21:22:09+08:00"
+    },
+    {
+      "key": "4782540026",
+      "body_sha256": "3c91d88952b8c6f6b16a9d36dc20871edcee6ca1147ea3ba02c745d69945386e",
+      "nickname": "未读",
+      "useful": 4,
+      "published": "2026-03-13T10:19:32+08:00"
+    },
+    {
+      "key": "4760499108",
+      "body_sha256": "0996b867e3b9de367b979c29d607dacec6b6dcfda1c3ef3616d77bbd372744e5",
+      "nickname": "北行小语",
+      "useful": 2,
+      "published": "2026-03-11T17:45:52+08:00"
+    },
+    {
+      "key": "4779928292",
+      "body_sha256": "bbc945c0aff553abd59afc36dbaece9561f98565f2b85ac47503ab71429ec00c",
+      "nickname": "我的玛吉阿米",
+      "useful": 2,
+      "published": "2026-03-16T17:00:03+08:00"
+    },
+    {
+      "key": "4844596558",
+      "body_sha256": "cf7d3b68a307b5cbd7eaf27d0283118f422e95e0d9e055a76426a86ae83afee6",
+      "nickname": "张宾",
+      "useful": 1,
+      "published": "2026-05-17T19:59:21+08:00"
+    },
+    {
+      "key": "4825558182",
+      "body_sha256": "09688313309c36c8306f9e05e25784d8477464d5b0ad2e774973d958fe06e6ff",
+      "nickname": "zbe599",
+      "useful": 1,
+      "published": "2026-04-23T16:23:24+08:00"
+    },
+    {
+      "key": "4831273803",
+      "body_sha256": "9f55675203b04aa5631a749982a578bee0f3bb3aed13cce3276817d95fb305f9",
+      "nickname": "玉君",
+      "useful": 1,
+      "published": "2026-05-01T10:11:21+08:00"
+    },
+    {
+      "key": "4808022402",
+      "body_sha256": "f7b2bd18e0fa5ba3972b03df47fbdb4d50b4fa81597c7f93797b56473099633e",
+      "nickname": "夜間飛行",
+      "useful": 3,
+      "published": "2026-04-01T10:58:33+08:00"
+    }
+  ]
+}

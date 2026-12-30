@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "3793023",
+  "file": "movie-3793023.jpg",
+  "sha256": "60554b1b49b8e6cb64bbebf0b364ee36ee3c39ab33031ac68ba3d8dc973bd503",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+  "page": "https://www.themoviedb.org/movie/20453",
+  "matched_by": "tt1187043",
+  "label": "3 Idiots",
+  "observed": "2026-12-29T21:40:05+08:00"
+}

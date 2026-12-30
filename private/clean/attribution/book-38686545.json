@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38686545",
+  "source": "https://book.douban.com/subject/38686545/comments/",
+  "observed": "2026-12-29T21:37:33+08:00",
+  "items": [
+    {
+      "key": "4975178839",
+      "body_sha256": "03e721f32fd73c977abcacd40d5e476ae4fe7736885d774c361210c928a8e60b",
+      "nickname": "十点翻片儿",
+      "useful": 2,
+      "published": "2026-11-11T21:08:27+08:00"
+    },
+    {
+      "key": "4975044788",
+      "body_sha256": "cc91a637f11968d234b0725c8c00932d51f16b79421f56fbf7dd1f399e35b66c",
+      "nickname": "闻夕felicity",
+      "useful": 1,
+      "published": "2026-11-05T10:04:10+08:00"
+    },
+    {
+      "key": "4975650062",
+      "body_sha256": "b3d61f6f959b31d28e71ff78385f849f3f4bf2a1299e65ffb38e5723c1392c99",
+      "nickname": "玛雅蓝",
+      "useful": 2,
+      "published": "2026-11-17T14:27:20+08:00"
+    },
+    {
+      "key": "4988066277",
+      "body_sha256": "5c4139f2f3a54901f6f4ce2e628ae45c01abda6c88e5f6952d7260c71df9cc25",
+      "nickname": "麒麟",
+      "useful": 0,
+      "published": "2026-11-22T21:42:22+08:00"
+    },
+    {
+      "key": "4980753280",
+      "body_sha256": "6537dc049e728c2780505296732d26c2cc974d327a9a7a2378a8876da5355fd6",
+      "nickname": "RaSku",
+      "useful": 0,
+      "published": "2026-11-23T17:18:10+08:00"
+    },
+    {
+      "key": "4975098607",
+      "body_sha256": "638c505371f2335cd98565efca7220cbe549af6b384d03a20e45a76c8c278eb1",
+      "nickname": "de陆钓雪",
+      "useful": 0,
+      "published": "2026-11-12T06:23:09+08:00"
+    },
+    {
+      "key": "4987671562",
+      "body_sha256": "e6414e3e71ba260dd990912703f87671e80bd02bf179bf0a90119ff11a3367fd",
+      "nickname": "微青Pro",
+      "useful": 0,
+      "published": "2026-11-13T00:14:41+08:00"
+    },
+    {
+      "key": "4975763333",
+      "body_sha256": "0b2491b6e2a2fddba82433a9e31eda51c8ff9d8e49e8624ca11fa3272c6e848a",
+      "nickname": "格一",
+      "useful": 0,
+      "published": "2026-11-17T22:27:13+08:00"
+    },
+    {
+      "key": "5015988420",
+      "body_sha256": "f9492d441642e474970ff9c6eb18216ca62f792347afb21f1bf4f03442c442ec",
+      "nickname": "伊夏",
+      "useful": 0,
+      "published": "2026-12-17T09:38:23+08:00"
+    },
+    {
+      "key": "5000252354",
+      "body_sha256": "d51c0eaf405d627c2d62c7b472fa9482bc7d499f7a03a9f6bb992cade5af8899",
+      "nickname": "阿梦",
+      "useful": 0,
+      "published": "2026-11-28T19:14:38+08:00"
+    },
+    {
+      "key": "4986659216",
+      "body_sha256": "febadd45ca9954a0902f8a724407a499c7435a6b892d4432cc674954cf1bb88c",
+      "nickname": "可听可读",
+      "useful": 0,
+      "published": "2026-11-11T11:53:03+08:00"
+    },
+    {
+      "key": "4991068835",
+      "body_sha256": "123f0b7582e2a17e967c98a2e0e7291814fe5178196f8aaae39399a1c750e68e",
+      "nickname": "透明人leon",
+      "useful": 0,
+      "published": "2026-11-17T08:54:11+08:00"
+    }
+  ]
+}

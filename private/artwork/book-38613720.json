@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38613720",
+  "file": "book-38613720.jpg",
+  "sha256": "d057899c0641198b645feb23da3314573212af9ee850819a3c3eca8f2b9aab3a",
+  "width": 474,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/754/754964879.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787549648795",
+  "matched_by": "9787549648795",
+  "label": "空地（簡體書）",
+  "observed": "2026-12-29T21:39:02+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1291560",
+  "file": "movie-1291560.jpg",
+  "sha256": "809390550ac2e94ac70344faabefef3de47831ab383a9d75aeb87a0c7b9857f7",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/rtGDOeG9LzoerkDGZF9dnVeLppL.jpg",
+  "page": "https://www.themoviedb.org/movie/8392",
+  "matched_by": "tt0096283",
+  "label": "My Neighbor Totoro",
+  "observed": "2026-12-29T21:40:15+08:00"
+}

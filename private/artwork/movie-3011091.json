@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "3011091",
+  "file": "movie-3011091.jpg",
+  "sha256": "c061cd818b0651107480645e424e04e38bea4b51999fbd2b8b6e8654aeed3ccb",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/lsy3aEsEfYIHdLRk4dontZ4s85h.jpg",
+  "page": "https://www.themoviedb.org/movie/28178",
+  "matched_by": "tt1028532",
+  "label": "Hachi: A Dog's Tale",
+  "observed": "2026-12-29T21:39:59+08:00"
+}

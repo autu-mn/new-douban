@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37430704",
+  "file": "book-37430704.jpg",
+  "sha256": "77b868a30eb7108eb4277106cced75291eb1f9fbe4db53d19c26b71b083b3d5d",
+  "width": 398,
+  "height": 400,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/753/753398056.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787533980566",
+  "matched_by": "9787533980566",
+  "label": "一個女人認為自己是行星（簡體書）",
+  "observed": "2026-12-30T01:30:00+08:00"
+}

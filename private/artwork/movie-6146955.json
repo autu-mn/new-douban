@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "6146955",
+  "file": "movie-6146955.jpg",
+  "sha256": "089143ee073793b1d2bf3a83c4c48e4c0e7e2c463defdf0a3437d5c04f0bd4d6",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/qHJTB0oDIFaTHihJBUr4zXlGPDz.jpg",
+  "page": "https://www.themoviedb.org/movie/80767",
+  "matched_by": "tt1772925",
+  "label": "Jiro Dreams of Sushi",
+  "observed": "2026-12-29T21:40:44+08:00"
+}

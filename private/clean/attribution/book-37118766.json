@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "37118766",
+  "source": "https://book.douban.com/subject/37118766/comments/",
+  "observed": "2026-12-29T21:35:12+08:00",
+  "items": [
+    {
+      "key": "4572736120",
+      "body_sha256": "83da4709eeb31793ce5416b3bb975373d8a461090a6af257a0029ae96f0b3208",
+      "nickname": "晋右史",
+      "useful": 155,
+      "published": "2025-08-16T01:10:14+08:00"
+    },
+    {
+      "key": "4623998185",
+      "body_sha256": "fa69a5f04d5cbc20ea3c4f59285012cb99b5e88d2c39cdb91ce5f898ab1d027f",
+      "nickname": "向银河开炮",
+      "useful": 139,
+      "published": "2025-09-17T15:09:26+08:00"
+    },
+    {
+      "key": "4626556640",
+      "body_sha256": "b8b503a8624a8329e7d3fd1d051e893a78bba272a5ad1a01a1dc11e3bf51e1cd",
+      "nickname": "深夜球迷",
+      "useful": 88,
+      "published": "2025-08-27T14:50:47+08:00"
+    },
+    {
+      "key": "4357090821",
+      "body_sha256": "401243263b5657ea8b24a5d2d4868950f3f3733b312df4d3af7fa4cb4fa0023b",
+      "nickname": "奎爷",
+      "useful": 52,
+      "published": "2025-08-23T16:17:23+08:00"
+    },
+    {
+      "key": "4638717834",
+      "body_sha256": "85f4ba775f5dc7502db6295d641a9c3db15f4e2fd50b77a4e0400345f69b5f29",
+      "nickname": "悼玉轩主人",
+      "useful": 35,
+      "published": "2025-09-11T21:09:03+08:00"
+    },
+    {
+      "key": "4653941077",
+      "body_sha256": "ec4f8806ce7ae66f8f5f94c9734525a67d1cb295e20c6aa1c9304788767413ee",
+      "nickname": "王小差🐺",
+      "useful": 26,
+      "published": "2025-09-30T15:45:14+08:00"
+    },
+    {
+      "key": "4699447963",
+      "body_sha256": "adae0b0956393839a3e6edbde9c50ce3cd853c179501a29195c09b24362c1f9f",
+      "nickname": "慢慢走",
+      "useful": 24,
+      "published": "2025-11-25T22:41:13+08:00"
+    },
+    {
+      "key": "4618661565",
+      "body_sha256": "5e72614d4cf119a6eb243fb267bdbdea66c9a59e5cc42afa3f15a09c59af7f71",
+      "nickname": "李克",
+      "useful": 21,
+      "published": "2025-08-18T16:18:45+08:00"
+    },
+    {
+      "key": "4618897475",
+      "body_sha256": "afa13123af254941470fec24d852c2d8bacc5f9fc60980e67e7467cfdb246034",
+      "nickname": "雁渡寒潭",
+      "useful": 20,
+      "published": "2025-08-28T13:04:21+08:00"
+    },
+    {
+      "key": "4647637433",
+      "body_sha256": "797d78212dd95e74e3ff37b96a92501c49676645476254386bdac71de86a8932",
+      "nickname": "flyinsky",
+      "useful": 14,
+      "published": "2025-12-09T00:54:25+08:00"
+    },
+    {
+      "key": "4631777129",
+      "body_sha256": "0ddd68b834a23de3cb216167a834737f054195fc1802c4b1917be60246fe7811",
+      "nickname": "谁弱谁强",
+      "useful": 11,
+      "published": "2025-12-17T00:45:10+08:00"
+    },
+    {
+      "key": "4358724243",
+      "body_sha256": "43cb400e13219fa14751d1e6dd4cac73547870a1020b8a79ea222353099bb127",
+      "nickname": "非必要也赚梁皇",
+      "useful": 14,
+      "published": "2025-12-04T09:53:35+08:00"
+    }
+  ]
+}

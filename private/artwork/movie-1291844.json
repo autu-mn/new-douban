@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1291844",
+  "file": "movie-1291844.jpg",
+  "sha256": "1cc56128b0723f1edf53dfc8360dec4ed52729be2693c9610e552f9cc8f3002b",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/5M0j0B18abtBI5gi2RhfjjurTqb.jpg",
+  "page": "https://www.themoviedb.org/movie/280",
+  "matched_by": "tt0103064",
+  "label": "Terminator 2: Judgment Day",
+  "observed": "2026-12-29T21:41:48+08:00"
+}

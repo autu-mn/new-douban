@@ -1,0 +1,287 @@
+定稿3 | 2026-12-30 | Windows / Python 3.11.9 / PostgreSQL 14.24
+分组记录。以下为最终复验输出，去掉 pytest 的本机绝对路径。
+首次扩展套件的媒体排序负例出现一次 503（预期 422），该次 44 passed, 1 failed。
+下列完整复跑没有跳过项目。未确定首次 503 的原因。
+
+[A] 持久模式 init → import_batch → --check → enrich --apply → import_media → setup_api
+    系统目录、只读 SQL 与 TestClient 抽查，随后停止本次实例。
+('pr2_douban', 'pr2_owner', '127.0.0.1', 65423, '14.24', None)
+{
+  "action": "insert",
+  "results": [
+    {
+      "kind": "book",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    },
+    {
+      "kind": "movie",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    }
+  ]
+}
+{
+  "action": "verify_only",
+  "results": [
+    {
+      "kind": "book",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    },
+    {
+      "kind": "movie",
+      "mode": "public_page",
+      "works": 50,
+      "reviews": 600,
+      "minimum": 12,
+      "maximum": 12,
+      "unrated": 0,
+      "local_votes": 0
+    }
+  ]
+}
+New references 100 verified 100
+Verified review rows, cover files (1200, 100)
+API role created and verified
+PostgreSQL 14.24 tables 20 columns 125 constraints {'c': 66, 'p': 20, 'u': 8, 'f': 24} explicit indexes 11 triggers 9 views 6
+account 0
+auth_session 0
+work 100
+work_credit 118
+tag 32
+work_tag 187
+shelf_mark 0
+rating 0
+review 1200
+review_like 0
+follow 0
+collection 0
+collection_item 0
+work_reference 100
+film_fact 50
+film_release 95
+book_fact 50
+detail_credit 1072
+review_source_detail 1200
+cover_asset 100
+SELECT count(*) FROM seed_gaps (0,)
+SELECT count(*) FROM review_source_detail WHERE useful_count=0 (34,)
+SELECT count(*) FROM work WHERE synopsis LIKE '%...' (0,)
+SELECT count(*) FROM work WHERE source_mode='public_page' (100,)
+works 100
+rankings 0
+works?q=活着 2
+works?tag=剧情&tag=家庭&tag=剧情 6
+works?q=活着&kind=book&credit=余华&year=2012 1
+活着 public_page 9.3 993556
+200 {'ready': True}
+[A 补充] 8000 运行实例只读核对 /api/v1/works/1 和 /api/v1/works
+{'subject_id': '1292365', 'title': '活着', 'source_mode': 'public_page', 'source_score': 9.3, 'source_votes': 993556, 'comments_source': 'https://movie.douban.com/subject/1292365/comments/'}
+100
+
+[B] python -B -X utf8 -m pytest tests -v -p no:cacheprovider --tb=short
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0
+plugins: anyio-4.15.1, platformdirs-4.12.3
+collecting ... collected 45 items
+
+tests/test_accounts.py::test_import_and_health PASSED                    [  2%]
+tests/test_accounts.py::test_login_logout PASSED                         [  4%]
+tests/test_accounts.py::test_invalid_registration PASSED                 [  6%]
+tests/test_audit.py::test_exact_password PASSED                          [  8%]
+tests/test_audit.py::test_db_scope PASSED                                [ 11%]
+tests/test_audit.py::test_invalid_stored_hash PASSED                     [ 13%]
+tests/test_audit.py::test_source_like_does_not_grant_edit PASSED         [ 15%]
+tests/test_audit.py::test_catalog_counts_and_blank_filters PASSED        [ 17%]
+tests/test_audit.py::test_unavailable_database PASSED                    [ 20%]
+tests/test_audit.py::test_read_only_snapshot PASSED                      [ 22%]
+tests/test_catalog.py::test_search PASSED                                [ 24%]
+tests/test_catalog.py::test_intersection_and_detail PASSED               [ 26%]
+tests/test_catalog.py::test_similarity_against_sets PASSED               [ 28%]
+tests/test_community.py::test_list_atomicity PASSED                      [ 31%]
+tests/test_community.py::test_likes PASSED                               [ 33%]
+tests/test_community.py::test_follow_and_feed PASSED                     [ 35%]
+tests/test_contract.py::test_api_contract PASSED                         [ 37%]
+tests/test_contract.py::test_nul_and_unknown_inputs PASSED               [ 40%]
+tests/test_contract.py::test_aggregation_trap PASSED                     [ 42%]
+tests/test_contract.py::test_rank_tie PASSED                             [ 44%]
+tests/test_details.py::test_details PASSED                               [ 46%]
+tests/test_details.py::test_credit_filter_and_review_counts PASSED       [ 48%]
+tests/test_final_audit.py::test_attribution_guard[duplicate] PASSED      [ 51%]
+tests/test_final_audit.py::test_attribution_guard[sid] PASSED            [ 53%]
+tests/test_final_audit.py::test_attribution_guard[future] PASSED         [ 55%]
+tests/test_final_audit.py::test_attribution_guard[no_timezone] PASSED    [ 57%]
+tests/test_final_audit.py::test_attribution_guard[marker] PASSED         [ 60%]
+tests/test_final_audit.py::test_attribution_guard[bool] PASSED           [ 62%]
+tests/test_final_audit.py::test_attribution_guard[body] PASSED           [ 64%]
+tests/test_final_audit.py::test_final_batch_does_not_count_site_reviews PASSED [ 66%]
+tests/test_final_audit.py::test_missing_strict_batch_marker PASSED       [ 68%]
+tests/test_media.py::test_source_votes_and_site_likes_are_independent PASSED [ 71%]
+tests/test_media.py::test_local_names_and_identity PASSED                [ 73%]
+tests/test_media.py::test_binary_cover PASSED                            [ 75%]
+tests/test_public_snapshot.py::test_public_provenance PASSED             [ 77%]
+tests/test_public_snapshot.py::test_all_public_endpoints PASSED          [ 80%]
+tests/test_public_snapshot.py::test_all_cover_bytes PASSED               [ 82%]
+tests/test_public_snapshot.py::test_rank_before_rounding PASSED          [ 84%]
+tests/test_rated_batch.py::test_sample_boundary PASSED                   [ 86%]
+tests/test_rated_batch.py::test_live_ranking PASSED                      [ 88%]
+tests/test_records.py::test_marks_and_auth PASSED                        [ 91%]
+tests/test_records.py::test_rating_lifecycle PASSED                      [ 93%]
+tests/test_records.py::test_review_access PASSED                         [ 95%]
+tests/test_records.py::test_two_http_requests_one_vote PASSED            [ 97%]
+tests/test_review_ratings.py::test_review_stars_are_current_and_do_not_multiply_rows PASSED [100%]
+
+======================= 45 passed in 129.98s (0:02:09) ========================
+
+[C] python -B -X utf8 pilot/audit_pg.py + pilot/audit_final.py
+
+PostgreSQL 14.24
+PASS works-credits-edges (6, 8, 11)
+PASS same-title (2,)
+PASS tag-search (3,)
+PASS duplicate-source 23505
+PASS invalid-month 23514
+PASS movie-isbn 23514
+PASS duplicate-user 23505
+PASS duplicate-sample 23505
+PASS no-author-or-key 23514
+PASS duplicate-follow 23505
+PASS self-follow 23514
+PASS source-not-vote (0, None, 0, 0, 0, 0, 0)
+PASS stars-0 23514
+PASS stars-6 23514
+PASS stars-None 23502
+PASS duplicate-vote 23505
+PASS one (1, Decimal('5.0000000000000000'), 0, 0, 0, 0, 1)
+PASS two-after-tags-and-reviews (2, Decimal('4.0000000000000000'), 0, 0, 1, 0, 1)
+PASS feed (2,)
+PASS change (2, Decimal('2.0000000000000000'), 1, 0, 1, 0, 0)
+PASS remove-one (1, Decimal('1.00000000000000000000'), 1, 0, 0, 0, 0)
+PASS remove-last (0, None, 0, 0, 0, 0, 0)
+PASS book-same-title-separate (0, None, 0, 0, 0, 0, 0)
+PASS book-ranked (1,)
+PASS mark-and-reviews-remain (1, 2)
+PASS unfollow (0,)
+PASS duplicate-like 23505
+PASS likes (1,)
+PASS cascade-likes (0,)
+PASS wrong-work-kind 23514
+PASS wrong-list-kind 23514
+PASS duplicate-item 23505
+PASS cascade-items-only (0, 6)
+PASS fractional-insert 23514
+PASS fractional-update 23514
+PASS nan 23514
+PASS source-overflow 23514
+PASS source-precision 23514
+PASS mixed-blank 23514
+PASS blank-login 23514
+PASS padded-tag 23514
+PASS isbn-check-digit 23514
+PASS isbn-letters 23514
+PASS self-like-insert 23514
+PASS self-like-update 23514
+PASS reassign-author 23514
+PASS move-review 23514
+PASS fake-source 23514
+PASS fractional-source-star 23514
+PASS shift-vote 23514
+PASS retype-work 23514
+PASS swap-item 23514
+PASS wrong-parent 23514
+PASS invalid-mark 23514
+PASS missing-work 23503
+PASS orphan-like 23503
+PASS manual-url 428C9
+PASS empty-batch 23514
+PASS invalid-subject 23514
+PASS unknown-seed-id 23514
+PASS local-review-not-seed 23514
+PASS url https://book.douban.com/subject/4913064/
+PASS same-key-different-kind movie
+PASS preserve-publish-time True
+PASS mark-changed wish
+PASS multiple-local-reviews 1
+PASS three-missing-fields 3
+PASS duplicate-batch-id 23514
+PASS null-batch-id 23514
+PASS repeat-seed-preserves-local 9
+PASS no-gaps 0
+PASS fanout-counterexample 12
+PASS fanout-correct-voters 2
+PASS rollback-batch 活着
+PASS ranking-ties [2, 1, 3]
+PASS distribution True
+PASS feed-no-external 5
+PASS no-third-party-feed 0
+PASS reciprocal-follow 2
+PASS concurrent-rating wait observed, peer=23505
+PASS concurrent-like wait observed, peer=23505
+PASS concurrent-follow wait observed, peer=23505
+PASS concurrent-rollback wait observed, peer=committed
+PASS race-counts [2, 1, 1]
+PLAN title-equals Index Scan work_title_idx rows 1 filtered 0 shared_blocks 3
+PLAN contains Seq Scan  rows 1 filtered 10005 shared_blocks 172
+PLAN optional-trgm Bitmap Heap Scan  rows 1 filtered 0 shared_blocks 10
+Disposable instance stopped and removed.
+PG 140024 final
+score 10.04 rejected 23514
+percent rounded rejected 23514
+price NaN rejected 23514
+fractional cent rejected 23514
+blank binding rejected 23514
+NULL in genres rejected 23514
+nested regions rejected 23514
+empty alias rejected 23514
+blank cover evidence rejected 23514
+NULL nickname rejected 23502
+NULL useful rejected 23502
+NULL publication rejected 23502
+time reversed rejected 23514
+PASS incomplete batch blocked film_release
+PASS incomplete batch blocked book_fact
+PASS incomplete batch blocked review_source_detail
+PASS incomplete batch blocked cover_asset
+PASS incomplete batch blocked detail_credit
+PASS final batch, including restored savepoints
+[{'kind': 'book', 'mode': 'public_page', 'works': 50, 'reviews': 600, 'minimum': 12, 'maximum': 12, 'unrated': 0, 'local_votes': 0}, {'kind': 'movie', 'mode': 'public_page', 'works': 50, 'reviews': 600, 'minimum': 12, 'maximum': 12, 'unrated': 0, 'local_votes': 0}]
+PASS isolation and full comparison
+
+[D] python -B -X utf8 demo/check_site.py + demo/check_clean_site.py
+users ratings reviews likes follows lists entries marks source (8, 502, 12, 38, 9, 2, 6, 6, 1200)
+titles consistent votes rank min_voters max_voters (100, 100, Decimal('502'), 2, 3, 7)
+Verified pr2_defense on a disposable local cluster, role pr2_api
+rank / mean / votes 2 4.40 5
+PASS standard demo login via empty form, no shortcut or password in HTML
+PASS discovery, author, year, tag AND, page, ISBN, detail and guest
+rank / mean / votes 1 4.50 6
+rank / mean / votes 3 3.83 6
+rank / mean / votes 2 4.40 5
+PASS ratings SQL, threshold, marks, both like origins, review order and paging
+PASS current author vote absent -> 5 -> 2 -> absent; peer like 0 -> 1, no self-like
+PASS registration, public lists, owner controls, text escaping, follow/feed
+PASS create, two-item batch, duplicate rejected with note retained, remove, delete, quick book list
+API operations 38 / 38 missing []
+PASS widths 1440, 1024, 768, 390, 320 on selected pages; no page errors
+PASS project entry, no demo shortcut, first and last vote, profile updates and empty ranking
+PASS two windows, conflict on second item rolls back first, draft preserved and corrected retry
+
+[E] python -B -X utf8 -m pytest tests/test_media.py -q -p no:cacheprovider --tb=short
+3 passed in 33.24s
+Offline parse_detail check: PASS full, PASS rejected truncated

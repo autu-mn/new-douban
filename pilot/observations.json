@@ -1,0 +1,184 @@
+{
+  "notice": "仅核对字段用，不是可提交的种子库。未保留网页、简介或短评原文。日期为本机观察日期，历史样本非当天实况。",
+  "movie_connectivity": {
+    "mode": "movie",
+    "observed_on": "2026-12-22",
+    "robots_http": 200,
+    "records": [
+      {
+        "url": "https://movie.douban.com/subject/1292365/",
+        "http": 302,
+        "redirect_host": "sec.douban.com"
+      }
+    ],
+    "stop": "http_non_200"
+  },
+  "book": {
+    "mode": "book",
+    "observed_at": "2026-12-22T12:25:23.621201+08:00",
+    "robots_http": 404,
+    "records": [
+      {
+        "url": "https://book.douban.com/subject/4913064/",
+        "http": 200,
+        "kind": "book",
+        "id": "4913064",
+        "title": "活着",
+        "date": "2012-8",
+        "creators": [
+          "余华"
+        ],
+        "translator_present": false,
+        "isbn": "9787506365437",
+        "score10": "9.4",
+        "votes": "933108",
+        "summary_present": true,
+        "tag_elements": 0,
+        "shorts": {
+          "inspected": 5,
+          "with_key": 5,
+          "unique_keys": 5,
+          "with_stars": 5,
+          "nonempty": 5
+        }
+      },
+      {
+        "url": "https://book.douban.com/subject/1007305/",
+        "http": 200,
+        "kind": "book",
+        "id": "1007305",
+        "title": "红楼梦",
+        "date": "1982-3",
+        "creators": [
+          "(清)曹雪芹",
+          "(清)无名氏"
+        ],
+        "translator_present": false,
+        "isbn": "9787020002207",
+        "score10": "9.7",
+        "votes": "473124",
+        "summary_present": true,
+        "tag_elements": 0,
+        "shorts": {
+          "inspected": 5,
+          "with_key": 5,
+          "unique_keys": 5,
+          "with_stars": 5,
+          "nonempty": 5
+        }
+      },
+      {
+        "url": "https://book.douban.com/subject/1084336/",
+        "http": 200,
+        "kind": "book",
+        "id": "1084336",
+        "title": "小王子",
+        "date": "2003-8",
+        "creators": [
+          "[法] 安东尼·德·圣-埃克苏佩里"
+        ],
+        "translator_present": true,
+        "isbn": "9787020042494",
+        "score10": "9.1",
+        "votes": "806910",
+        "summary_present": true,
+        "tag_elements": 0,
+        "shorts": {
+          "inspected": 5,
+          "with_key": 5,
+          "unique_keys": 5,
+          "with_stars": 4,
+          "nonempty": 5
+        }
+      }
+    ]
+  },
+  "book_tags": {
+    "mode": "indexed_tag_links",
+    "observed_on": "2026-12-22",
+    "edges": [
+      {
+        "from": "https://book.douban.com/tag/中国文学",
+        "to": "https://book.douban.com/subject/4913064/"
+      },
+      {
+        "from": "https://book.douban.com/tag/余华",
+        "to": "https://book.douban.com/subject/4913064/"
+      },
+      {
+        "from": "https://book.douban.com/tag/古典文学",
+        "to": "https://book.douban.com/subject/1007305/"
+      },
+      {
+        "from": "https://book.douban.com/tag/童话",
+        "to": "https://book.douban.com/subject/1084336/"
+      }
+    ]
+  },
+  "movie_archive": {
+    "mode": "archive",
+    "observed_at": "2026-12-22T12:24:50.783690+08:00",
+    "source": "https://raw.githubusercontent.com/iphysresearch/TOP250movie_douban/0c6734620ce3d06cddd46de5d48ffb7f79fb62ae/case_data/",
+    "records": [
+      {
+        "kind": "movie",
+        "id": "1292365",
+        "title": "活着",
+        "date": "1994",
+        "creators": [
+          "张艺谋"
+        ],
+        "score10": "9.1",
+        "votes": "266600",
+        "genres": [
+          "剧情",
+          "家庭"
+        ],
+        "summary_present": true,
+        "shorts": null
+      },
+      {
+        "kind": "movie",
+        "id": "1307914",
+        "title": "无间道 無間道",
+        "date": "2002",
+        "creators": [
+          "刘伟强",
+          "麦兆辉"
+        ],
+        "score10": "9.0",
+        "votes": "400820",
+        "genres": [
+          "剧情",
+          "悬疑",
+          "犯罪"
+        ],
+        "summary_present": true,
+        "shorts": null
+      },
+      {
+        "kind": "movie",
+        "id": "1292052",
+        "title": "肖申克的救赎 The Shawshank Redemption",
+        "date": "1994",
+        "creators": [
+          "弗兰克·德拉邦特"
+        ],
+        "score10": "9.6",
+        "votes": "877684",
+        "genres": [
+          "剧情",
+          "犯罪"
+        ],
+        "summary_present": true,
+        "shorts": {
+          "inspected": 5,
+          "with_key": 5,
+          "unique_keys": 5,
+          "with_stars": 5,
+          "nonempty": 5
+        }
+      }
+    ]
+  }
+}

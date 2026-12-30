@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "39011887",
+  "observed": "2026-12-30T02:08:45+08:00",
+  "source": "https://book.douban.com/subject/39011887/comments/",
+  "items": [
+    {
+      "key": "4991552752",
+      "body_sha256": "e510a585a7c4c1389a772572570d94691f5be08d29e94e97f205e13226db7cd7",
+      "nickname": "努力学习的某喵",
+      "useful": 33,
+      "published": "2026-12-02T18:18:14+08:00"
+    },
+    {
+      "key": "5005723303",
+      "body_sha256": "3b85e0802e3aa039ed4501886af32d4512cb38d18d650f564759f54d47f7e41a",
+      "nickname": "五月阿隆",
+      "useful": 18,
+      "published": "2026-12-05T01:35:09+08:00"
+    },
+    {
+      "key": "4991574435",
+      "body_sha256": "9576fa0a7ac613d5f5a0d230173e089b79c954c89e7243e316e2c9bb20aead9f",
+      "nickname": "读历史的文献人",
+      "useful": 18,
+      "published": "2026-12-10T16:40:40+08:00"
+    },
+    {
+      "key": "4998648067",
+      "body_sha256": "5cd2de91ab4c8346775dc357745c298a8f3a74d26cb20633f7af11dffc6e60b8",
+      "nickname": "不教而诛",
+      "useful": 12,
+      "published": "2026-11-26T19:09:19+08:00"
+    },
+    {
+      "key": "4991368122",
+      "body_sha256": "7d3f99a96577ab8596772174f08d89caf6286ec6866ccb3edd13e75323b558e1",
+      "nickname": "方寸虛舟.",
+      "useful": 10,
+      "published": "2026-12-12T22:25:43+08:00"
+    },
+    {
+      "key": "5014758159",
+      "body_sha256": "1f55b6a13a833d96b400e551ec7ccabb44456b055f5b180efb84793fd5589ebc",
+      "nickname": "梅菲斯特的仆人",
+      "useful": 8,
+      "published": "2026-12-15T19:45:05+08:00"
+    },
+    {
+      "key": "4991988349",
+      "body_sha256": "a1cc79928f0056414831b7c109cc01e2731655ed4d9b66665db1e77778f2ee53",
+      "nickname": "方塘",
+      "useful": 7,
+      "published": "2026-12-16T16:08:27+08:00"
+    },
+    {
+      "key": "5012678254",
+      "body_sha256": "d64a87b408f26a94c62cc9df286ea28521dc24cb2f69775226b57cf20434a9e7",
+      "nickname": "忍冬書舍主人",
+      "useful": 5,
+      "published": "2026-12-13T06:22:16+08:00"
+    },
+    {
+      "key": "4991651467",
+      "body_sha256": "3b88c7a72e1ea8aa8c26a387eb9dbb018f84aa04908daeb556a88ecd4bdc7b13",
+      "nickname": "伍德斯托克",
+      "useful": 5,
+      "published": "2026-12-12T15:52:31+08:00"
+    },
+    {
+      "key": "5011016800",
+      "body_sha256": "16d52a4c327bc5b8ec44e1111dc241b07d3639245f665ebcb8da4dd2d124840d",
+      "nickname": "Quintillis",
+      "useful": 4,
+      "published": "2026-12-15T10:49:52+08:00"
+    },
+    {
+      "key": "5014202039",
+      "body_sha256": "d78a4ab4f6ffbf05b0402cc3c554a1d0e7f6809937ad73abc34f68670dd64d56",
+      "nickname": "正始仙草冻",
+      "useful": 5,
+      "published": "2026-12-14T22:44:43+08:00"
+    },
+    {
+      "key": "5017902280",
+      "body_sha256": "d40954bdb032f06eabd725ce64c6e377c10dda9187d440e53b3c4378100d04e5",
+      "nickname": "苏格拉底和猪",
+      "useful": 5,
+      "published": "2026-12-19T16:53:39+08:00"
+    }
+  ]
+}

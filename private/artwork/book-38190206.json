@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38190206",
+  "file": "book-38190206.jpg",
+  "sha256": "b080e1afb538ae249fba905f8c25030751e614c0570b4f43a0454763ce187478",
+  "width": 473,
+  "height": 678,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/755/755074505.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787550745056",
+  "matched_by": "9787550745056",
+  "label": "灰姑娘謎局（簡體書）",
+  "observed": "2026-12-29T21:39:42+08:00"
+}

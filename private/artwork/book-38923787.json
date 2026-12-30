@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38923787",
+  "file": "book-38923787.webp",
+  "sha256": "1da2035ad10ae59acde36e9b95faf4d5d849548ef8b9ce90e950e295acd3fa21",
+  "width": 270,
+  "height": 311,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/11/20/b462a417-22c2-483e-86c2-f9aa72c380be.webp",
+  "page": "https://neodb.social/book/0TnH7d0moRweczL5NehxHm",
+  "matched_by": "9787507242034",
+  "label": "卡尔维诺意大利童话 （全15册）",
+  "observed": "2026-12-30T01:35:44+08:00"
+}

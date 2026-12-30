@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37118766",
+  "file": "book-37118766.jpg",
+  "sha256": "4852f65e890f86985498ce1cfdde076bc0aeb964108226fd0702a916faa23961",
+  "width": 294,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/720/720819229.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787208192294",
+  "matched_by": "9787208192294",
+  "label": "安史之亂：歷史、宣傳與神話（簡體書）",
+  "observed": "2026-12-29T21:37:44+08:00"
+}

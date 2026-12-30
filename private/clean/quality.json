@@ -1,0 +1,76 @@
+{
+  "omitted": [
+    {
+      "kind": "book",
+      "id": "38508862",
+      "reason": "missing date,score10,votes,comments"
+    },
+    {
+      "kind": "book",
+      "id": "38923787",
+      "reason": "only 9 eligible comments"
+    },
+    {
+      "kind": "book",
+      "id": "39034129",
+      "reason": "missing date,score10,votes,synopsis,comments"
+    },
+    {
+      "kind": "book",
+      "id": "38521378",
+      "reason": "no verified attribution"
+    }
+  ],
+  "selection": "rated-named-v1",
+  "movie": {
+    "works": 50,
+    "candidates": 1000,
+    "excluded": {
+      "contact_or_truncated": 3,
+      "missing_stars": 13,
+      "over_quota": 376,
+      "length": 8
+    },
+    "kept": 600,
+    "min": 12,
+    "max": 12,
+    "unrated": 0,
+    "credits": 57,
+    "tags": 23,
+    "multi_credit": 6,
+    "with_month": 0,
+    "with_isbn": 0,
+    "with_publisher": 0,
+    "years": [
+      1939,
+      2015
+    ]
+  },
+  "book": {
+    "works": 50,
+    "candidates": 999,
+    "excluded": {
+      "unverified": 249,
+      "length": 11,
+      "missing_stars": 39,
+      "over_quota": 98,
+      "invalid_name": 1,
+      "contact_or_truncated": 1
+    },
+    "kept": 600,
+    "min": 12,
+    "max": 12,
+    "unrated": 0,
+    "credits": 61,
+    "tags": 11,
+    "multi_credit": 6,
+    "with_month": 50,
+    "with_isbn": 50,
+    "with_publisher": 50,
+    "years": [
+      1982,
+      2026
+    ]
+  },
+  "sha256": "6a6c07bf3ba7c53d829b91e785aea8372392e1e6177d601dc44a08405f9bdc2f"
+}

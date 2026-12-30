@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "10533913",
+  "file": "movie-10533913.jpg",
+  "sha256": "504cbffb8fa97295d42f44342db440bb7f0d346aaf7649ba05fd6927fed588eb",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/2H1TmgdfNtsKlU9jKdeNyYL5y8T.jpg",
+  "page": "https://www.themoviedb.org/movie/150540",
+  "matched_by": "tt2096673",
+  "label": "Inside Out",
+  "observed": "2026-12-29T21:40:48+08:00"
+}

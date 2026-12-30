@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1293929",
+  "file": "movie-1293929.jpg",
+  "sha256": "b8da521df5f6f16c4439d8e956a46e26245531af904f7631e7d4518d2249caa6",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/8TfLAfIh5Qxp2J4ZjOafHYhWtDb.jpg",
+  "page": "https://www.themoviedb.org/movie/688",
+  "matched_by": "tt0112579",
+  "label": "The Bridges of Madison County",
+  "observed": "2026-12-29T21:41:18+08:00"
+}

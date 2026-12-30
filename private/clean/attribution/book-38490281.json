@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38490281",
+  "source": "https://book.douban.com/subject/38490281/comments/",
+  "observed": "2026-12-29T21:39:03+08:00",
+  "items": [
+    {
+      "key": "4992387581",
+      "body_sha256": "f10a26cd3893444d405fbc621c664f17e943683dbb2cb344719ff6d144559b29",
+      "nickname": "神山树",
+      "useful": 10,
+      "published": "2026-11-18T21:56:27+08:00"
+    },
+    {
+      "key": "4955482448",
+      "body_sha256": "1b4a0b39fde971504a8b7b2b3546b67a872f7518006daaddaadf7d85dd15a012",
+      "nickname": "Coekleon",
+      "useful": 4,
+      "published": "2026-10-15T21:28:32+08:00"
+    },
+    {
+      "key": "4974994569",
+      "body_sha256": "c1acde47e22f14080ad8fbfc54f8f2102bb944be39178200f08de8a7834a5e60",
+      "nickname": "新星出版社",
+      "useful": 2,
+      "published": "2026-10-26T13:45:35+08:00"
+    },
+    {
+      "key": "4870405565",
+      "body_sha256": "9f6dc9eac0afa4434d9f21e3f37093aeb1d08186ee44e7994d67d57196d8f892",
+      "nickname": "林小七",
+      "useful": 2,
+      "published": "2026-06-22T22:56:30+08:00"
+    },
+    {
+      "key": "4977863311",
+      "body_sha256": "c12de2fb5f39e11431b26f7e7fef69eca9b1a40ab35f5e506c8139540666c329",
+      "nickname": "violetta0029",
+      "useful": 2,
+      "published": "2026-11-04T20:58:37+08:00"
+    },
+    {
+      "key": "4858749297",
+      "body_sha256": "49c969a5ea578a4e18961a808c22afff2988fa88f06e6b0fbe51b96904bb7867",
+      "nickname": "阿原",
+      "useful": 2,
+      "published": "2026-11-17T08:57:39+08:00"
+    },
+    {
+      "key": "4992205354",
+      "body_sha256": "7f0fc9fef2d468b18c83db4d5c5e08e7735726dc904142977d978178bb216e66",
+      "nickname": "自我了J侦探",
+      "useful": 2,
+      "published": "2026-11-18T17:48:01+08:00"
+    },
+    {
+      "key": "4997386693",
+      "body_sha256": "3a972df837276b1550137fb9794cd21d0a5ad432a337164858a9b023f83ad1f7",
+      "nickname": "八颗甜糖",
+      "useful": 2,
+      "published": "2026-11-25T00:33:57+08:00"
+    },
+    {
+      "key": "4995933077",
+      "body_sha256": "faeb5436d025eeaaabd2409fd1860e3ebc1e290f10d4829e754aacfba2047c9e",
+      "nickname": "西姐",
+      "useful": 2,
+      "published": "2026-11-23T02:56:02+08:00"
+    },
+    {
+      "key": "4999369446",
+      "body_sha256": "4e7e6675ee00527de2fa463334c433961b98579aa2619c117bed0748a1603874",
+      "nickname": "航海警戒",
+      "useful": 3,
+      "published": "2026-11-27T18:13:57+08:00"
+    },
+    {
+      "key": "5012722931",
+      "body_sha256": "993a8aef9c6761cae3643e00c222469afe373fc55efb94e820f30b4741706ad0",
+      "nickname": "不懈不戒",
+      "useful": 1,
+      "published": "2026-12-13T09:45:51+08:00"
+    },
+    {
+      "key": "4956057575",
+      "body_sha256": "ceadb78a6a8a8e18d3c8093a674a947dda2feb5df3fad95b5edcb1fba7f910a8",
+      "nickname": "La Veritas",
+      "useful": 1,
+      "published": "2026-12-01T23:58:34+08:00"
+    }
+  ]
+}

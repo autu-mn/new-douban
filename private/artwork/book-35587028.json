@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "35587028",
+  "file": "book-35587028.jpg",
+  "sha256": "bd6a4ad9fd02dabeea7eb97f3bb5c39090503afb80ae229c4eee46ed66cdaf6d",
+  "width": 300,
+  "height": 401,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/753/753396610.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787533966102",
+  "matched_by": "9787533966102",
+  "label": "生死疲勞（簡體書）",
+  "observed": "2026-12-29T21:38:00+08:00"
+}

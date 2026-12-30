@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38574884",
+  "observed": "2026-12-30T02:08:14+08:00",
+  "source": "https://book.douban.com/subject/38574884/comments/",
+  "items": [
+    {
+      "key": "4964795933",
+      "body_sha256": "99e935587dcdb9801db3997fe3237b7ce417350eda60864ba88687bf32bd290b",
+      "nickname": "白启文学馆",
+      "useful": 25,
+      "published": "2026-10-13T11:40:25+08:00"
+    },
+    {
+      "key": "4961920341",
+      "body_sha256": "6665237576644e3d2d495347e82db96a537859a9d1f1ecb9a0b2e9013316ed8d",
+      "nickname": "NSBetter",
+      "useful": 5,
+      "published": "2026-10-27T22:04:08+08:00"
+    },
+    {
+      "key": "4961195024",
+      "body_sha256": "42ef307334a0654afb9cd7afd1bc993f2703982d4d134a5b557b9aef9e8e5342",
+      "nickname": "de陆钓雪",
+      "useful": 2,
+      "published": "2026-10-22T20:38:07+08:00"
+    },
+    {
+      "key": "4959557766",
+      "body_sha256": "a86036809d2ec4b34f5cce2772a7a44d968beab7f337dea53a3e2158f6fdb5df",
+      "nickname": "葱油烧饼",
+      "useful": 2,
+      "published": "2026-10-06T14:56:55+08:00"
+    },
+    {
+      "key": "4948904688",
+      "body_sha256": "27ffe49e3ffba3ab9d16f64599517806a618efc4fd76574e3ff185f42d137f69",
+      "nickname": "一只大鱼",
+      "useful": 3,
+      "published": "2026-10-18T16:49:45+08:00"
+    },
+    {
+      "key": "4965710378",
+      "body_sha256": "e16eeae46656678b17a3c6dd38032614e754cfa7cd7335ea3f590493fc245b9d",
+      "nickname": "阿梦",
+      "useful": 2,
+      "published": "2026-10-14T16:39:14+08:00"
+    },
+    {
+      "key": "4969329309",
+      "body_sha256": "a98406e7af9cfa78d74aa62e37f3dd79b03a84f78217e090909e4a854f963578",
+      "nickname": "凝脂",
+      "useful": 1,
+      "published": "2026-10-19T09:08:28+08:00"
+    },
+    {
+      "key": "4962566309",
+      "body_sha256": "313630f828e3989373e911ae5adccd5ef536afdea582d25fc7edbf391307836f",
+      "nickname": "伊夏",
+      "useful": 0,
+      "published": "2026-10-21T11:13:06+08:00"
+    },
+    {
+      "key": "4948746543",
+      "body_sha256": "22f7360e37a755b6ba2a9d37f2d2217e3e1cf2751bf006301495f5d3603a933b",
+      "nickname": "我就是楚囚",
+      "useful": 0,
+      "published": "2026-11-04T16:52:12+08:00"
+    },
+    {
+      "key": "4971532958",
+      "body_sha256": "9335ffed52ef0c0beb5b5537a72d242983b2a11cfa3b460a05eb85e1564b15e1",
+      "nickname": "尔因斯坦",
+      "useful": 0,
+      "published": "2026-11-06T10:31:57+08:00"
+    },
+    {
+      "key": "4972248612",
+      "body_sha256": "f3cfcfad55cb9d567b8f840a1dd5f16e2a778c01589efc2d03846b1bb6e31856",
+      "nickname": "twopersons",
+      "useful": 0,
+      "published": "2026-11-06T14:19:53+08:00"
+    },
+    {
+      "key": "4983327886",
+      "body_sha256": "565a9c86d85e5b621edb5a993e4646bb62fdaef9c8180db1a31730578682969b",
+      "nickname": "kordelia",
+      "useful": 0,
+      "published": "2026-11-06T23:35:59+08:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "38686545",
+  "file": "book-38686545.jpg",
+  "sha256": "bf9981f935a9fd898e3101af7f4fce3ceaa1368c15e7776d94ff8a3d8e0d0c4d",
+  "width": 270,
+  "height": 384,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/item/doubanbook/2026/11/02/f45d0f47-8724-4204-8cbd-641246b441da.jpg",
+  "page": "https://neodb.social/book/0a6HIiL7Q2NA5p37WTwtXW",
+  "matched_by": "9787572632303",
+  "label": "美味的毒药",
+  "observed": "2026-12-30T01:35:53+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "4286510",
+  "file": "book-4286510.jpg",
+  "sha256": "3b40a0c7871472605fc877051e60b8137ced0b95bff7d4487f6189351987b74b",
+  "width": 270,
+  "height": 397,
+  "provider": "NeoDB",
+  "source": "https://neodb.social/m/book/2021/09/16be4b0d3f-f301-4b75-a935-57278779cfd4.jpg",
+  "page": "https://neodb.social/book/7EH5KWqWGEZZbszG0iyCUf",
+  "matched_by": "9789570467567",
+  "label": "金瓶梅",
+  "observed": "2026-12-30T01:33:52+08:00"
+}

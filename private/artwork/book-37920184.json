@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "37920184",
+  "file": "book-37920184.jpg",
+  "sha256": "1be239d8e5367c1e75d96bb2e0c05988d8c7348c9176d4ea7eae6b879f240ce4",
+  "width": 299,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/710/710117595.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787101175950",
+  "matched_by": "9787101175950",
+  "label": "真事隱：康熙廢儲與正史虛構（簡體書）",
+  "observed": "2026-12-29T21:38:18+08:00"
+}

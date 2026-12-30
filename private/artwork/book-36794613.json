@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "36794613",
+  "file": "book-36794613.jpg",
+  "sha256": "15e44664f47bdfd00beb4afc14b419120a0026db91480e5a5239a0292b240bd0",
+  "width": 299,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/710/710023424.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787100234245",
+  "matched_by": "9787100234245",
+  "label": "康熙的紅票：全球化中的清朝（簡體書）",
+  "observed": "2026-12-29T21:37:28+08:00"
+}

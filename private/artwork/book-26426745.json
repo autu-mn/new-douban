@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "26426745",
+  "file": "book-26426745.jpg",
+  "sha256": "bcf5b5d967fb87af00b219b4e08def85d1cbe007036d23523b558ee41f612dad",
+  "width": 300,
+  "height": 407,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/753/753257532.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787532575329",
+  "matched_by": "9787532575329",
+  "label": "容齋隨筆（簡體書）",
+  "observed": "2026-12-29T21:38:04+08:00"
+}

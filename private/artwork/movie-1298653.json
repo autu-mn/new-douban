@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1298653",
+  "file": "movie-1298653.jpg",
+  "sha256": "eee24dcb6c597208abbfb685cf3960f5597c32a7029be9752a708ab597e7713c",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/7lLJgKnAicAcR5UEuo8xhSMj18w.jpg",
+  "page": "https://www.themoviedb.org/movie/8358",
+  "matched_by": "tt0162222",
+  "label": "Cast Away",
+  "observed": "2026-12-29T21:41:53+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1300267",
+  "file": "movie-1300267.jpg",
+  "sha256": "1f33acd5dd9cc1dd465fb3ab9b0ed05a48de5342a6de108cb77c013ee9073c19",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/lNz2Ow0wGCAvzckW7EOjE03KcYv.jpg",
+  "page": "https://www.themoviedb.org/movie/770",
+  "matched_by": "tt0031381",
+  "label": "Gone with the Wind",
+  "observed": "2026-12-29T21:40:03+08:00"
+}

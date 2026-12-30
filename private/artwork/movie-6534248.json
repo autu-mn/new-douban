@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "6534248",
+  "file": "movie-6534248.jpg",
+  "sha256": "786d7ff38c298a9ad41bca1b59ddc66e8e48ddb297583d92b9671cb45276ab8e",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/zWoIgZ7mgmPkaZjG0102BSKFIqQ.jpg",
+  "page": "https://www.themoviedb.org/movie/82690",
+  "matched_by": "tt1772341",
+  "label": "Wreck-It Ralph",
+  "observed": "2026-12-29T21:41:10+08:00"
+}

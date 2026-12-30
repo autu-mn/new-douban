@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38420818",
+  "source": "https://book.douban.com/subject/38420818/comments/",
+  "observed": "2026-12-29T21:37:21+08:00",
+  "items": [
+    {
+      "key": "4872077579",
+      "body_sha256": "f66e4e305de741f46df7446bdcd07ef6efc1e3c881df83a9a79e6c81aa816871",
+      "nickname": "宫保鸡丁",
+      "useful": 110,
+      "published": "2026-07-12T17:30:17+08:00"
+    },
+    {
+      "key": "4896777099",
+      "body_sha256": "e2082f0893333ce723a79367c3e769a9acf483c7fce4ada017f0c41736f29847",
+      "nickname": "Nelly.L",
+      "useful": 45,
+      "published": "2026-07-31T15:07:29+08:00"
+    },
+    {
+      "key": "4896919898",
+      "body_sha256": "ff981a2ef929e845731138c23644ef04eaa9b5404c2bd5e4ed759e8711867a45",
+      "nickname": "Arcadian☀",
+      "useful": 44,
+      "published": "2026-07-28T21:19:10+08:00"
+    },
+    {
+      "key": "4872104030",
+      "body_sha256": "22eb4fcc94e6b0152444e0c1cac39406f01fdc6017cdeff3a8df8b6876876dd1",
+      "nickname": "一团吸雪鬼",
+      "useful": 36,
+      "published": "2026-08-01T04:16:37+08:00"
+    },
+    {
+      "key": "4872049604",
+      "body_sha256": "ebd4c48db01a7e4e5c3dc16bbcecd0e15d5afee5eee1b76502546a71fee7f1d3",
+      "nickname": "momo",
+      "useful": 27,
+      "published": "2026-06-22T17:50:45+08:00"
+    },
+    {
+      "key": "4894972488",
+      "body_sha256": "86531a07c0fe767f1eff4eb7ca09001563946dfd9ac4b29da8ee0c179891b654",
+      "nickname": "phoebe",
+      "useful": 19,
+      "published": "2026-10-06T12:15:50+08:00"
+    },
+    {
+      "key": "4928104736",
+      "body_sha256": "f56ca887bb2804cd02b809ee623368fd43a29706dafd2488e41c47e3de8876c6",
+      "nickname": "Eocjriso",
+      "useful": 13,
+      "published": "2026-09-13T07:48:05+08:00"
+    },
+    {
+      "key": "4907935548",
+      "body_sha256": "2044ca459a53ca596b4246bc54900546f91a82a101c0101ccfd210977f047a4c",
+      "nickname": "Liyingdi^_^",
+      "useful": 10,
+      "published": "2026-08-12T11:44:09+08:00"
+    },
+    {
+      "key": "4890413879",
+      "body_sha256": "367760f957628f56ea7b644bef0b4dfad5addb2e0cc5eed5b02177d98ddaa05c",
+      "nickname": "李子成熟时",
+      "useful": 13,
+      "published": "2026-07-20T17:50:45+08:00"
+    },
+    {
+      "key": "4904853795",
+      "body_sha256": "241bccf63521cfd60060d081d663b061b15e40038901367bd2cc59deec385214",
+      "nickname": "鸡狗腿子",
+      "useful": 11,
+      "published": "2026-08-29T18:16:58+08:00"
+    },
+    {
+      "key": "4896054809",
+      "body_sha256": "0be2cb0f47cccac8349ab683976e3d45d9e651e9aea2503033f014c488c21b8e",
+      "nickname": "冷水鱼",
+      "useful": 9,
+      "published": "2026-07-31T22:39:08+08:00"
+    },
+    {
+      "key": "4911520838",
+      "body_sha256": "49ba4ba38a9abf2f7b130bc99f795a90de15dad222fa5fb4fafc25bdbaef7103",
+      "nickname": "包子",
+      "useful": 8,
+      "published": "2026-08-27T16:59:32+08:00"
+    }
+  ]
+}

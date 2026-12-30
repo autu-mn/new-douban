@@ -1,0 +1,14 @@
+{
+  "kind": "book",
+  "subject_id": "1007305",
+  "file": "book-1007305.jpg",
+  "sha256": "66c0215541f9d446009ba4cfd48e9b4d765623303f67d4f9b3b91d32af0715f3",
+  "width": 300,
+  "height": 376,
+  "provider": "三民書局",
+  "source": "https://cdnec.sanmin.com.tw/product_images/702/702000220.jpg",
+  "page": "https://www.sanmin.com.tw/search?ct=K&qu=9787020002207",
+  "matched_by": "9787020002207",
+  "label": "紅樓夢(全二冊)（簡體書）",
+  "observed": "2026-12-29T21:37:10+08:00"
+}

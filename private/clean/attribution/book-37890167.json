@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "37890167",
+  "observed": "2026-12-30T02:07:40+08:00",
+  "source": "https://book.douban.com/subject/37890167/comments/",
+  "items": [
+    {
+      "key": "4757312777",
+      "body_sha256": "94d2999c492fb9b4f412070c564dedd60ae0e8d7b3a75c564de70af23d888feb",
+      "nickname": "蓝星观察员",
+      "useful": 111,
+      "published": "2026-02-05T12:52:53+08:00"
+    },
+    {
+      "key": "4749805588",
+      "body_sha256": "6c792bd9862e981b486f77601084623275c5def21fc87ee34cfc45289ad2b660",
+      "nickname": "Iris Hua",
+      "useful": 78,
+      "published": "2026-01-26T18:14:53+08:00"
+    },
+    {
+      "key": "4760276689",
+      "body_sha256": "e99ea68f8dac335e56cb0ea092e166219a2f62bfa9ba510872a44416caf40abf",
+      "nickname": "哒哒哒",
+      "useful": 43,
+      "published": "2026-02-05T23:21:11+08:00"
+    },
+    {
+      "key": "4748599505",
+      "body_sha256": "7c8dce50164b46b4d3e255c5a7d79c7dd79ce203b176e18521ad8ad9d4d27f64",
+      "nickname": "伊夏",
+      "useful": 36,
+      "published": "2026-02-04T09:05:06+08:00"
+    },
+    {
+      "key": "4747567174",
+      "body_sha256": "0eaa18a7faeae1bab374f7ebf743c98a8cfc814309f7a0f54731e36485cb9c00",
+      "nickname": "九命猫@victor-eyes",
+      "useful": 28,
+      "published": "2026-01-18T23:32:46+08:00"
+    },
+    {
+      "key": "4748613332",
+      "body_sha256": "568521bf24153165fcb1994889103a7d890379478d49d684725bdca49aaba9df",
+      "nickname": "杨子青",
+      "useful": 24,
+      "published": "2026-02-17T23:14:36+08:00"
+    },
+    {
+      "key": "4792225378",
+      "body_sha256": "d6229dd878342768c15a06df9518a976452775f0222aa2e6499adb4c9e74bfd7",
+      "nickname": "许12乱翻书",
+      "useful": 19,
+      "published": "2026-04-06T20:48:08+08:00"
+    },
+    {
+      "key": "4768954274",
+      "body_sha256": "0980ac3cf1f42ac6b94f4cf6fb0a865ceea6881ff927ae05340813429c8f2bfd",
+      "nickname": "熊阿姨",
+      "useful": 14,
+      "published": "2026-02-13T18:03:48+08:00"
+    },
+    {
+      "key": "4760076178",
+      "body_sha256": "85b47993534deb722b9303e69ca9cd465c8b46e56b35b2d699572b08e1dc3738",
+      "nickname": "光谱仪",
+      "useful": 16,
+      "published": "2026-02-02T20:36:37+08:00"
+    },
+    {
+      "key": "4810752958",
+      "body_sha256": "81a19cfae24ff3b7677b2dc8c453a113a45246f545a4bbe46fc7e753b8a0e928",
+      "nickname": "别吃蛋黄派",
+      "useful": 8,
+      "published": "2026-04-06T10:30:51+08:00"
+    },
+    {
+      "key": "4769060793",
+      "body_sha256": "6c71adad0bb96a2163dfad5947ee05ec9067bc5dcf4a4647322f68553c735491",
+      "nickname": "赫恩曼尼",
+      "useful": 8,
+      "published": "2026-03-31T10:52:55+08:00"
+    },
+    {
+      "key": "4820753766",
+      "body_sha256": "ae2a187d195508f4efe1871892fdcf58ca270a11163c1f46e259b049997ef031",
+      "nickname": "Memorimorti",
+      "useful": 7,
+      "published": "2026-04-17T02:23:27+08:00"
+    }
+  ]
+}

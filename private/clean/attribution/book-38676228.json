@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38676228",
+  "source": "https://book.douban.com/subject/38676228/comments/",
+  "observed": "2026-12-29T21:36:06+08:00",
+  "items": [
+    {
+      "key": "4985939629",
+      "body_sha256": "5ee0ad74af4d77a79a0d2c5b6efb58e5fa48366b54f11188b95a648f78ad9291",
+      "nickname": "Pooh",
+      "useful": 51,
+      "published": "2026-11-17T19:05:04+08:00"
+    },
+    {
+      "key": "4986002526",
+      "body_sha256": "3e1d173fa1ebe0f43bbfb6c94617fed9cf2d1e5b853e35640c0aaeecbde0ff21",
+      "nickname": "努力学习的某喵",
+      "useful": 40,
+      "published": "2026-11-14T20:38:03+08:00"
+    },
+    {
+      "key": "4990216559",
+      "body_sha256": "474da9c6b264a26b180afafd07ab4cbf381b32c8b966cabc0bb6e3bf6fc83cba",
+      "nickname": "smart daimi",
+      "useful": 18,
+      "published": "2026-11-16T01:45:06+08:00"
+    },
+    {
+      "key": "4992522576",
+      "body_sha256": "d5ec3a65680248546bc3165d983f9ba64312178651ed0f9c5a1b732ac1907f3e",
+      "nickname": "小北",
+      "useful": 19,
+      "published": "2026-11-19T00:12:18+08:00"
+    },
+    {
+      "key": "4996137827",
+      "body_sha256": "a256efdc15d762c1fd93ee8b7fcc70c4cee605ea5cfe33e1b1eb55a59cb04b9b",
+      "nickname": "小饼",
+      "useful": 14,
+      "published": "2026-12-09T17:58:04+08:00"
+    },
+    {
+      "key": "4993345946",
+      "body_sha256": "f6c0d52cf315ed76c7852ad2e44832a9380a38be1fcb2e315cf882d9beb52cee",
+      "nickname": "书店马牛走万川",
+      "useful": 7,
+      "published": "2026-12-06T21:14:09+08:00"
+    },
+    {
+      "key": "5007521687",
+      "body_sha256": "e8af7c1af1b872ba3cca173ad239803d9126891a00e2b4bcdb6f4e3938a9c4db",
+      "nickname": "加书亚在路上",
+      "useful": 5,
+      "published": "2026-12-06T21:53:13+08:00"
+    },
+    {
+      "key": "4987717935",
+      "body_sha256": "902088cf52a87b061183375259507a7f3a00829ed9819952c3daf3f2812a3cf1",
+      "nickname": "花大虫",
+      "useful": 4,
+      "published": "2026-11-21T10:42:41+08:00"
+    },
+    {
+      "key": "4989051409",
+      "body_sha256": "2514c8d1d79a3fc9f44a0c8a4293f81e8a1ad4aa8b6ac7bcac3573f1a3842f9e",
+      "nickname": "方寸虛舟.",
+      "useful": 5,
+      "published": "2026-11-21T18:10:01+08:00"
+    },
+    {
+      "key": "4989871221",
+      "body_sha256": "318c3965a9bb483add583a0c6888998866825bdb27b51bdc0561cd4f47ad03a7",
+      "nickname": "長樂無極",
+      "useful": 6,
+      "published": "2026-11-19T11:24:53+08:00"
+    },
+    {
+      "key": "5003194440",
+      "body_sha256": "92694c024bb7e4acf717c7c86daf899ee7645deadedb6ea6a87f77ebdefa572d",
+      "nickname": "Momo",
+      "useful": 5,
+      "published": "2026-12-01T22:58:18+08:00"
+    },
+    {
+      "key": "4999912201",
+      "body_sha256": "3a1f03379d97cfe3ac72b9d85f4256d58ab95bf4de2a424f1ed29803046b72f8",
+      "nickname": "宿清",
+      "useful": 6,
+      "published": "2026-11-28T11:32:49+08:00"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1300960",
+  "file": "movie-1300960.jpg",
+  "sha256": "07fc29e004aedb63c8b78b3d272cf381c3b13e396ee9b40542462f6356acdee7",
+  "width": 342,
+  "height": 514,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/vbi56h6a1BGjnhq2RnUrcQZs2aV.jpg",
+  "page": "https://www.themoviedb.org/movie/175",
+  "matched_by": "tt0095250",
+  "label": "The Big Blue",
+  "observed": "2026-12-29T21:40:55+08:00"
+}

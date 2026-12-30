@@ -1,0 +1,92 @@
+{
+  "kind": "book",
+  "subject_id": "38532617",
+  "observed": "2026-12-30T02:07:58+08:00",
+  "source": "https://book.douban.com/subject/38532617/comments/",
+  "items": [
+    {
+      "key": "4990812888",
+      "body_sha256": "ba9bd85ab9d2239b330bd50413dbd9991e7fe95f5eaffdf6f497b49c4be63cc3",
+      "nickname": "Jadeeee",
+      "useful": 72,
+      "published": "2026-11-16T22:09:24+08:00"
+    },
+    {
+      "key": "4981936876",
+      "body_sha256": "437a5220078a6e2c7128a81061254ab8c62a563e94ac18c324033808058d7df6",
+      "nickname": "Rover小玄",
+      "useful": 26,
+      "published": "2026-11-04T22:43:06+08:00"
+    },
+    {
+      "key": "4947150136",
+      "body_sha256": "96b0765833736e9d132c7001840e67451dfa7c231c47d564d35bd2db0dbca801",
+      "nickname": "Snfjd",
+      "useful": 16,
+      "published": "2026-09-18T23:17:24+08:00"
+    },
+    {
+      "key": "4991067795",
+      "body_sha256": "7df84424be5dfe1dea6d47ffec6cf99ff121430982c384c2a3f6f4a36c674309",
+      "nickname": "苏幕遮",
+      "useful": 18,
+      "published": "2026-11-17T08:51:17+08:00"
+    },
+    {
+      "key": "4993490212",
+      "body_sha256": "3fd91ff13091fa73e05ab799bdcc94894889640dfbfeae357386752bd57751a1",
+      "nickname": "Alice",
+      "useful": 10,
+      "published": "2026-11-20T13:27:52+08:00"
+    },
+    {
+      "key": "4977121471",
+      "body_sha256": "d9cb0f049e7204a895f73ff568c2d46b324858266f58e9358af94ffc13f275f8",
+      "nickname": "鸡狗腿子",
+      "useful": 8,
+      "published": "2026-11-20T02:18:20+08:00"
+    },
+    {
+      "key": "4974477078",
+      "body_sha256": "2180b252fbf323c5f27d783087fa2f1b678e99ca227a81bf4f4cb09a234dbe9c",
+      "nickname": "好想过春节",
+      "useful": 7,
+      "published": "2026-10-25T21:00:51+08:00"
+    },
+    {
+      "key": "4878117998",
+      "body_sha256": "375c7d099acb6f5e654c136353a3147dfe823a06989c80045aa2ae2b10dbea09",
+      "nickname": "路過小盧",
+      "useful": 5,
+      "published": "2026-11-20T17:32:53+08:00"
+    },
+    {
+      "key": "4990732765",
+      "body_sha256": "e8aa2d790d261dde144552f57b5738bfa8fdd8f195ac7ae1a3309ae2cc1fde87",
+      "nickname": "潇湘居士",
+      "useful": 4,
+      "published": "2026-11-20T05:13:55+08:00"
+    },
+    {
+      "key": "4992855115",
+      "body_sha256": "7f343add1af34a31506e8847124981b17f636ca57562fd0970a9f95d9370e7a0",
+      "nickname": "智久不下山",
+      "useful": 4,
+      "published": "2026-11-19T14:47:56+08:00"
+    },
+    {
+      "key": "4988775036",
+      "body_sha256": "c18a07ff16dd18807e9b0b79fa8c0ee1b7b0aec90f8e2247554ab7069a5e224b",
+      "nickname": "橘诺",
+      "useful": 3,
+      "published": "2026-11-22T23:06:05+08:00"
+    },
+    {
+      "key": "4988807597",
+      "body_sha256": "c052025e750c4e4e133b743c01f1aedb62dada0f5134f1510e3833b11eac3560",
+      "nickname": "木海",
+      "useful": 2,
+      "published": "2026-11-14T13:57:49+08:00"
+    }
+  ]
+}

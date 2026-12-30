@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1292218",
+  "file": "movie-1292218.jpg",
+  "sha256": "0e8763cab1cb3ff9d0c8394d0db65ab536ec38b8861025bb98625446bce97819",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/uQj3kqTPOVnEFnWr7esi90ZyzTm.jpg",
+  "page": "https://www.themoviedb.org/movie/666",
+  "matched_by": "tt0140888",
+  "label": "Central Station",
+  "observed": "2026-12-29T21:38:06+08:00"
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "movie",
+  "subject_id": "1297478",
+  "file": "movie-1297478.jpg",
+  "sha256": "8178f5e908c15e1636e4b6aca5ec6f34c0c7707774bb88133d8a2d4e58ed2bca",
+  "width": 342,
+  "height": 513,
+  "provider": "TMDB",
+  "source": "https://image.tmdb.org/t/p/w342/kO7YwEuyTfjXP8plVhmcLf3IlUq.jpg",
+  "page": "https://www.themoviedb.org/movie/8393",
+  "matched_by": "tt0080801",
+  "label": "The Gods Must Be Crazy",
+  "observed": "2026-12-29T21:41:22+08:00"
+}
